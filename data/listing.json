@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T12:32:50+00:00",
+  "checked_at": "2026-11-30T15:23:13+00:00",
   "complete": true,
   "records": [
     {
@@ -10544,20 +10544,6 @@
       ]
     },
     {
-      "id": "363349",
-      "number": "PAR-27-117",
-      "title": "INCLUDE Project: Omics Phenotypes Related to Down Syndrome (X01 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.T21"
-      ]
-    },
-    {
       "id": "363329",
       "number": "CDC-RFA-CE-27-0024",
       "title": "Comprehensive Suicide Prevention Program for States",
@@ -14331,6 +14317,90 @@
       ]
     },
     {
+      "id": "364314",
+      "number": "CDC-RFA-PW-27-0040",
+      "title": "Strengthening U.S. Public Health Infrastructure Through Tailored Support",
+      "agencyCode": "HHS-CDC-PHIC",
+      "agency": "Centers for Disease Control-PHIC",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.967"
+      ]
+    },
+    {
+      "id": "364312",
+      "number": "HHS-2027-ACF-OHS-CI-0025",
+      "title": "American Indian Alaska Native Head Start Expansion, Early Head Start Expansion and Early Head Start-Child Care Partnership Grants",
+      "agencyCode": "HHS-ACF-OHS",
+      "agency": "Administration for Children and Families - OHS",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.600"
+      ]
+    },
+    {
+      "id": "364313",
+      "number": "HHS-2027-ACF-OHS-CI-0204",
+      "title": "American Indian Alaska Native Head Start Grants in Multiple States",
+      "agencyCode": "HHS-ACF-OHS",
+      "agency": "Administration for Children and Families - OHS",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.600"
+      ]
+    },
+    {
+      "id": "363349",
+      "number": "PAR-28-088",
+      "title": "INCLUDE Project: Omics Phenotypes Related to Down Syndrome (X01 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.T21"
+      ]
+    },
+    {
+      "id": "364309",
+      "number": "20270505-TD-TR",
+      "title": "Media Projects",
+      "agencyCode": "NEH",
+      "agency": "National Endowment for the Humanities",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "45.036"
+      ]
+    },
+    {
+      "id": "364310",
+      "number": "20270505-ECD",
+      "title": "Curriculum Development: Western Civilization",
+      "agencyCode": "NEH",
+      "agency": "National Endowment for the Humanities",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "45.038"
+      ]
+    },
+    {
       "id": "364003",
       "number": "UST-SIPPRA-2027-003",
       "title": "Social Impact Partnerships to Pay for Results Act Demonstration Projects",
@@ -14593,73 +14663,17 @@
       ]
     },
     {
-      "id": "364309",
-      "number": "20270505-TD-TR",
-      "title": "Media Projects",
-      "agencyCode": "NEH",
-      "agency": "National Endowment for the Humanities",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
+      "id": "364321",
+      "number": "SB-OCFCS-26-002",
+      "title": "FY26 (2) Congressional Directed Spending 2",
+      "agencyCode": "SBA",
+      "agency": "Small Business Administration",
+      "openDate": "11/30/2026",
+      "closeDate": "12/01/2026",
+      "oppStatus": "posted",
+      "docType": "synopsis",
       "cfdaList": [
-        "45.036"
-      ]
-    },
-    {
-      "id": "364310",
-      "number": "20270505-ECD",
-      "title": "Curriculum Development: Western Civilization",
-      "agencyCode": "NEH",
-      "agency": "National Endowment for the Humanities",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "45.038"
-      ]
-    },
-    {
-      "id": "364312",
-      "number": "HHS-2027-ACF-OHS-CI-0025",
-      "title": "American Indian Alaska Native Head Start Expansion, Early Head Start Expansion and Early Head Start-Child Care Partnership Grants",
-      "agencyCode": "HHS-ACF-OHS",
-      "agency": "Administration for Children and Families - OHS",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.600"
-      ]
-    },
-    {
-      "id": "364313",
-      "number": "HHS-2027-ACF-OHS-CI-0204",
-      "title": "American Indian Alaska Native Head Start Grants in Multiple States",
-      "agencyCode": "HHS-ACF-OHS",
-      "agency": "Administration for Children and Families - OHS",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.600"
-      ]
-    },
-    {
-      "id": "364314",
-      "number": "CDC-RFA-PW-27-0040",
-      "title": "Strengthening U.S. Public Health Infrastructure Through Tailored Support",
-      "agencyCode": "HHS-CDC-PHIC",
-      "agency": "Centers for Disease Control-PHIC",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.967"
+        "59.059"
       ]
     }
   ]
