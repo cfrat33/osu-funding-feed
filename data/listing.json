@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T03:37:31+00:00",
+  "checked_at": "2026-12-01T06:45:00+00:00",
   "complete": true,
   "records": [
     {
@@ -11363,20 +11363,6 @@
       ]
     },
     {
-      "id": "363992",
-      "number": "F26AS00023",
-      "title": "F26AS00023 FY2026 Prescott Marine Mammal Rescue and Response Grant Program",
-      "agencyCode": "DOI-FWS",
-      "agency": "Fish and Wildlife Service",
-      "openDate": "09/29/2026",
-      "closeDate": "11/30/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "15.683"
-      ]
-    },
-    {
       "id": "363991",
       "number": "PAR-28-074",
       "title": "Early to Definitive Clinical Trials (R61/R33 Clinical Trial Required)",
@@ -12225,20 +12211,6 @@
       ]
     },
     {
-      "id": "364138",
-      "number": "O-NIJ-2026-172804",
-      "title": "NIJ FY 2026 Research on the Abuse, Neglect, and Exploitation of Elderly Individuals",
-      "agencyCode": "USDOJ-OJP-NIJ",
-      "agency": "National Institute of Justice",
-      "openDate": "10/22/2026",
-      "closeDate": "11/30/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "16.560"
-      ]
-    },
-    {
       "id": "363533",
       "number": "HRSA-27-033",
       "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
@@ -12305,20 +12277,6 @@
         "93.242",
         "93.172",
         "93.361"
-      ]
-    },
-    {
-      "id": "364140",
-      "number": "O-NIJ-2026-172806",
-      "title": "NIJ FY 2026 Research and Evaluation on Violent Crime: Gangs and Organized Criminal Groups (Domestic and Transnational)",
-      "agencyCode": "USDOJ-OJP-NIJ",
-      "agency": "National Institute of Justice",
-      "openDate": "10/22/2026",
-      "closeDate": "11/30/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "16.560"
       ]
     },
     {
@@ -14527,20 +14485,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "10.742"
-      ]
-    },
-    {
-      "id": "364139",
-      "number": "O-NIJ-2026-172805",
-      "title": "NIJ FY 2026 Research and Evaluation on Drones as First Responders",
-      "agencyCode": "USDOJ-OJP-NIJ",
-      "agency": "National Institute of Justice",
-      "openDate": "10/22/2026",
-      "closeDate": "11/30/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "16.560"
       ]
     },
     {
