@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T15:29:15+00:00",
+  "checked_at": "2026-12-01T18:36:50+00:00",
   "complete": true,
   "records": [
     {
@@ -13662,20 +13662,6 @@
       ]
     },
     {
-      "id": "364026",
-      "number": "DE-FOA-0003577",
-      "title": "Silcon Carbide Cladding Lead Test Rod Development-Phase 1",
-      "agencyCode": "DOE-ID",
-      "agency": "Idaho Field Office",
-      "openDate": "10/05/2026",
-      "closeDate": "12/07/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "81.121"
-      ]
-    },
-    {
       "id": "364269",
       "number": "RFA-HG-28-008",
       "title": "Educational Hub for Expanding the Computational Genomics and Data Science Workforce (U24 Clinical Trials Not Allowed)",
@@ -14460,21 +14446,6 @@
       ]
     },
     {
-      "id": "364294",
-      "number": "27-501",
-      "title": "Foundational Research in Robotics (FRR)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "11/19/2026",
-      "closeDate": "11/19/2076",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.070",
-        "47.041"
-      ]
-    },
-    {
       "id": "364303",
       "number": "NEAPS2605",
       "title": "NEA Jazz Masters Tribute Concert and Related Events, FY 2027",
@@ -14619,6 +14590,34 @@
       "docType": "forecast",
       "cfdaList": [
         "93.690"
+      ]
+    },
+    {
+      "id": "364026",
+      "number": "DE-FOA-0003577",
+      "title": "Silcon Carbide Cladding Lead Test Rod Development-Phase 1",
+      "agencyCode": "DOE-ID",
+      "agency": "Idaho Field Office",
+      "openDate": "10/05/2026",
+      "closeDate": "12/07/2026",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.121"
+      ]
+    },
+    {
+      "id": "364294",
+      "number": "27-501",
+      "title": "Foundational Research in Robotics (FRR)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "11/19/2026",
+      "closeDate": "12/01/2076",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.041"
       ]
     }
   ]
