@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T15:32:34+00:00",
+  "checked_at": "2026-12-03T18:33:03+00:00",
   "complete": true,
   "records": [
     {
@@ -1294,20 +1294,6 @@
       "id": "359070",
       "number": "NOT-HD-25-008",
       "title": "Notice of Intent to Publish a Funding Opportunity Announcement for Impact of Technology and Digital Media Exposure Usage on Child and Adolescent Development",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/25/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.865"
-      ]
-    },
-    {
-      "id": "359827",
-      "number": "NOT-HD-25-006",
-      "title": "Notice of Intent to Publish a Funding Opportunity Announcement for ClinGen Genomic Curation Expert Panels",
       "agencyCode": "HHS-NIH11",
       "agency": "National Institutes of Health",
       "openDate": "06/25/2025",
@@ -9902,20 +9888,6 @@
       ]
     },
     {
-      "id": "362575",
-      "number": "PAR-28-025",
-      "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/27/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.859"
-      ]
-    },
-    {
       "id": "363274",
       "number": "HRSA-27-055",
       "title": "Chronic Care Telehealth Centers of Excellence Program",
@@ -11103,20 +11075,6 @@
         "93.853",
         "93.242",
         "93.279"
-      ]
-    },
-    {
-      "id": "363878",
-      "number": "PDR-2600-DC-0006",
-      "title": "FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity",
-      "agencyCode": "HUD",
-      "agency": "Department of Housing and Urban Development",
-      "openDate": "09/16/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "14.259"
       ]
     },
     {
@@ -14265,20 +14223,6 @@
       ]
     },
     {
-      "id": "364331",
-      "number": "2028ENDTOENDTEST",
-      "title": "testing the grant submission process from start to finish",
-      "agencyCode": "NEA",
-      "agency": "National Endowment for the Arts",
-      "openDate": "12/02/2026",
-      "closeDate": "02/28/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.024"
-      ]
-    },
-    {
       "id": "362278",
       "number": "PAR-28-018",
       "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
@@ -14564,6 +14508,55 @@
         "93.473",
         "93.24R",
         "93.ESR"
+      ]
+    },
+    {
+      "id": "363878",
+      "number": "PDR-2600-DC-0006",
+      "title": "FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity",
+      "agencyCode": "HUD",
+      "agency": "Department of Housing and Urban Development",
+      "openDate": "09/16/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "14.259"
+      ]
+    },
+    {
+      "id": "359827",
+      "number": "PAR-28-030",
+      "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "05/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.853",
+        "93.543",
+        "93.TR7",
+        "93.HDT",
+        "93.TR3",
+        "93.242",
+        "93.393",
+        "93.846"
+      ]
+    },
+    {
+      "id": "362575",
+      "number": "PAR-28-025",
+      "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "05/25/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.859"
       ]
     }
   ]
