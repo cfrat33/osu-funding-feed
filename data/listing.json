@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T12:38:14+00:00",
+  "checked_at": "2026-12-03T15:32:34+00:00",
   "complete": true,
   "records": [
     {
@@ -409,20 +409,6 @@
       "cfdaList": [
         "11.303",
         "11.302"
-      ]
-    },
-    {
-      "id": "356204",
-      "number": "NOT-NS-24-061",
-      "title": "Notice of Intent to Publish a Funding Opportunity Announcement for Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 - Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "08/26/2024",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.853"
       ]
     },
     {
@@ -5778,20 +5764,6 @@
       ]
     },
     {
-      "id": "360639",
-      "number": "PA-26-085",
-      "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/22/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.989"
-      ]
-    },
-    {
       "id": "360638",
       "number": "RFA-TW-25-002",
       "title": "LAUNCHing Leaders for Future U.S. Investments in Global Health Research (D43 Clinical Trial Optional)",
@@ -7221,20 +7193,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "47.041"
-      ]
-    },
-    {
-      "id": "362101",
-      "number": "PAR-28-011",
-      "title": "Feasibility Studies to Inform the Design of Future Clinical Trials",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "04/28/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.213"
       ]
     },
     {
@@ -9817,20 +9775,6 @@
       ]
     },
     {
-      "id": "363195",
-      "number": "RFA-OH-27-047",
-      "title": "NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/15/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "363210",
       "number": "RFA-HD-28-003",
       "title": "Elucidation and Validation of the role of Transporters in the Placenta, Lactating Mammary Gland, Developing Gut, and Blood Brain Barrier",
@@ -10126,34 +10070,6 @@
       ]
     },
     {
-      "id": "363299",
-      "number": "RFA-OH-27-056",
-      "title": "NIOSH Small Research Grant Program (R03)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/23/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
-      "id": "363189",
-      "number": "RFA-OH-27-034",
-      "title": "NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/15/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "363342",
       "number": "RFA-IP-27-035",
       "title": "Expanded Surveillance for Pediatric Infectious Diseases",
@@ -10165,20 +10081,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.083"
-      ]
-    },
-    {
-      "id": "363327",
-      "number": "RFA-OH-27-033",
-      "title": "NIOSH Exploratory/Developmental Grant Program (R21)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/27/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
       ]
     },
     {
@@ -10829,20 +10731,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.136"
-      ]
-    },
-    {
-      "id": "363783",
-      "number": "RFA-OH-27-078",
-      "title": "NIOSH Mentored Research Scientist Development Award (K01)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "09/01/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
       ]
     },
     {
@@ -13290,20 +13178,6 @@
       ]
     },
     {
-      "id": "363292",
-      "number": "RFA-OH-27-044",
-      "title": "NIOSH Robotics and Intelligent Mining Technology and Workplace Safety Research (U60)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "364252",
       "number": "RFA-DA-28-009",
       "title": "Drug Development Infrastructure Supporting the Research Community in Medication Repurposing for Substance Use Disorders",
@@ -13360,68 +13234,12 @@
       ]
     },
     {
-      "id": "363289",
-      "number": "RFA-OH-27-032",
-      "title": "Occupational Safety and Health Research (R01)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "363417",
       "number": "RFA-OH-27-054",
       "title": "World Trade Center Youth Research Coordinating Center (U54)",
       "agencyCode": "HHS-CDC-HHSCDCERA",
       "agency": "Centers for Disease Control and Prevention - ERA",
       "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
-      "id": "363369",
-      "number": "RFA-OH-27-049",
-      "title": "NIOSH Centers of Excellence for Total Worker Health&reg; (U19)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
-      "id": "363281",
-      "number": "RFA-OH-27-048",
-      "title": "Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
-      "id": "363232",
-      "number": "RFA-OH-27-045",
-      "title": "NIOSH Miner Safety and Health Training Program - Western United States &ndash; U60",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/17/2026",
       "closeDate": "",
       "oppStatus": "forecasted",
       "docType": "forecast",
@@ -14461,20 +14279,6 @@
       ]
     },
     {
-      "id": "363792",
-      "number": "HHS-2027-ACF-OHS-CH-0125",
-      "title": "Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States",
-      "agencyCode": "HHS-ACF-OHS",
-      "agency": "Administration for Children and Families - OHS",
-      "openDate": "09/02/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.600"
-      ]
-    },
-    {
       "id": "362278",
       "number": "PAR-28-018",
       "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
@@ -14488,6 +14292,34 @@
         "93.HL6",
         "93.3RC",
         "93.8RC"
+      ]
+    },
+    {
+      "id": "356204",
+      "number": "RFA-NS-28-016",
+      "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "01/26/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.NS1"
+      ]
+    },
+    {
+      "id": "361394",
+      "number": "PAR-28-068",
+      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "09/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.543"
       ]
     },
     {
@@ -14523,17 +14355,215 @@
       ]
     },
     {
-      "id": "361394",
-      "number": "PAR-28-068",
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "id": "363327",
+      "number": "RFA-OH-27-033",
+      "title": "NIOSH Exploratory/Developmental Grant Program (R21)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/27/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363189",
+      "number": "RFA-OH-27-034",
+      "title": "NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/15/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363292",
+      "number": "RFA-OH-27-044",
+      "title": "NIOSH Robotics and Intelligent Mining Technology and Workplace Safety Research (U60)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363232",
+      "number": "RFA-OH-27-045",
+      "title": "NIOSH Miner Safety and Health Training Program - Western United States &ndash; U60",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/17/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363195",
+      "number": "RFA-OH-27-047",
+      "title": "NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/15/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363281",
+      "number": "RFA-OH-27-048",
+      "title": "Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363369",
+      "number": "RFA-OH-27-049",
+      "title": "NIOSH Centers of Excellence for Total Worker Health&reg; (U19)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363299",
+      "number": "RFA-OH-27-056",
+      "title": "NIOSH Small Research Grant Program (R03)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/23/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363783",
+      "number": "RFA-OH-27-078",
+      "title": "NIOSH Mentored Research Scientist Development Award (K01)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "09/01/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363289",
+      "number": "RFA-OH-27-032",
+      "title": "Occupational Safety and Health Research (R01)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
+      ]
+    },
+    {
+      "id": "363792",
+      "number": "HHS-2027-ACF-OHS-CH-0125",
+      "title": "Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States",
+      "agencyCode": "HHS-ACF-OHS",
+      "agency": "Administration for Children and Families - OHS",
+      "openDate": "09/02/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.600"
+      ]
+    },
+    {
+      "id": "360639",
+      "number": "PA-28-023",
+      "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
       "agencyCode": "HHS-NIH11",
       "agency": "National Institutes of Health",
       "openDate": "12/03/2026",
-      "closeDate": "09/25/2029",
+      "closeDate": "03/05/2030",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
-        "93.543"
+        "93.393",
+        "93.AGR",
+        "93.KRP",
+        "93.396",
+        "93.DE1",
+        "93.395",
+        "93.846",
+        "93.TR4",
+        "93.399",
+        "93.242",
+        "93.8RP",
+        "93.TR3",
+        "93.394",
+        "93.286",
+        "93.989"
+      ]
+    },
+    {
+      "id": "362101",
+      "number": "PAR-28-011",
+      "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "03/16/2030",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.THR",
+        "93.310",
+        "93.GM7",
+        "93.HL2",
+        "93.AA1",
+        "93.HG1",
+        "93.543",
+        "93.DA1",
+        "93.NR1",
+        "93.AGR",
+        "93.1RP",
+        "93.EB1",
+        "93.KRP",
+        "93.WHR",
+        "93.473",
+        "93.24R",
+        "93.ESR"
       ]
     }
   ]
