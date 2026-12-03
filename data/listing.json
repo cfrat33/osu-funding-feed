@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T09:31:35+00:00",
+  "checked_at": "2026-12-03T12:38:14+00:00",
   "complete": true,
   "records": [
     {
@@ -5428,20 +5428,6 @@
       ]
     },
     {
-      "id": "361394",
-      "number": "PAR-26-119",
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/03/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.867"
-      ]
-    },
-    {
       "id": "361399",
       "number": "PAR-26-152",
       "title": "Precision Approaches in Radiation Synthetic Combinations (PAIRS, RP1 Clinical Trial Optional)",
@@ -5881,20 +5867,6 @@
       ]
     },
     {
-      "id": "360646",
-      "number": "PAR-26-087",
-      "title": "NEI New Innovator Award (DP2 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/23/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.867"
-      ]
-    },
-    {
       "id": "359155",
       "number": "PAR-25-449",
       "title": "Mind and Body Interventions to Restore Whole Person Health via Emotional Well-Being Mechanisms (R61/R33 Clinical Trial Required)",
@@ -6201,20 +6173,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.310"
-      ]
-    },
-    {
-      "id": "361426",
-      "number": "PAR-26-113",
-      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/09/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.867"
       ]
     },
     {
@@ -6641,20 +6599,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.855"
-      ]
-    },
-    {
-      "id": "362278",
-      "number": "PAR-27-029",
-      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/06/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.351"
       ]
     },
     {
@@ -14445,6 +14389,20 @@
       ]
     },
     {
+      "id": "364134",
+      "number": "HHS-2027-ACF-ORR-ZU-0045",
+      "title": "Residential Services for Unaccompanied Alien Children",
+      "agencyCode": "HHS-ACF-ORR",
+      "agency": "Administration for Children and Families - ORR",
+      "openDate": "10/30/2026",
+      "closeDate": "12/29/2026",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.676"
+      ]
+    },
+    {
       "id": "361606",
       "number": "PAR-28-032",
       "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
@@ -14475,6 +14433,20 @@
       ]
     },
     {
+      "id": "363791",
+      "number": "HHS-2027-ACF-OHS-CH-0112",
+      "title": "Head Start/Early Head Grants in Multiple States",
+      "agencyCode": "HHS-ACF-OHS",
+      "agency": "Administration for Children and Families - OHS",
+      "openDate": "09/02/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.600"
+      ]
+    },
+    {
       "id": "364331",
       "number": "2028ENDTOENDTEST",
       "title": "testing the grant submission process from start to finish",
@@ -14486,20 +14458,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "45.024"
-      ]
-    },
-    {
-      "id": "364134",
-      "number": "HHS-2027-ACF-ORR-ZU-0045",
-      "title": "Residential Services for Unaccompanied Alien Children",
-      "agencyCode": "HHS-ACF-ORR",
-      "agency": "Administration for Children and Families - ORR",
-      "openDate": "10/30/2026",
-      "closeDate": "12/29/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.676"
       ]
     },
     {
@@ -14517,17 +14475,65 @@
       ]
     },
     {
-      "id": "363791",
-      "number": "HHS-2027-ACF-OHS-CH-0112",
-      "title": "Head Start/Early Head Grants in Multiple States",
-      "agencyCode": "HHS-ACF-OHS",
-      "agency": "Administration for Children and Families - OHS",
-      "openDate": "09/02/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
+      "id": "362278",
+      "number": "PAR-28-018",
+      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "01/25/2028",
+      "oppStatus": "posted",
+      "docType": "synopsis",
       "cfdaList": [
-        "93.600"
+        "93.HL6",
+        "93.3RC",
+        "93.8RC"
+      ]
+    },
+    {
+      "id": "360646",
+      "number": "PAR-28-066",
+      "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "01/25/2030",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AGR",
+        "93.8RP",
+        "93.1RP",
+        "93.637",
+        "93.989"
+      ]
+    },
+    {
+      "id": "361426",
+      "number": "PAR-28-067",
+      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "09/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.675"
+      ]
+    },
+    {
+      "id": "361394",
+      "number": "PAR-28-068",
+      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/03/2026",
+      "closeDate": "09/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.543"
       ]
     }
   ]
