@@ -320302,7 +320302,7 @@
     }
   },
   "357345": {
-    "checked_at": "2026-12-03T09:31:21+00:00",
+    "checked_at": "2026-12-04T12:28:29+00:00",
     "listing_signature": "384a4f060cbd6b44f3b3807a5b6a5569af58cac2b39ca443c71677cb4afd4206",
     "detail": {
       "id": 357345,
@@ -320362,8 +320362,12 @@
         "lastUpdatedDate": "Nov 22, 2024 02:35:02 PM EST",
         "applicantTypes": [
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
           },
           {
             "id": "12",
@@ -320378,28 +320382,36 @@
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
             "id": "25",
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
           },
           {
             "id": "13",
             "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "23",
-            "description": "Small businesses"
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
             "id": "04",
@@ -320408,18 +320420,6 @@
           {
             "id": "05",
             "description": "Independent school districts"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
           }
         ],
         "fundingInstruments": [
@@ -320553,7 +320553,7 @@
     }
   },
   "357346": {
-    "checked_at": "2026-12-03T09:31:22+00:00",
+    "checked_at": "2026-12-04T12:28:30+00:00",
     "listing_signature": "014472a7b48316cee5477afb30d9c0ce8b93279b2c82cb9b8381e9fa95481880",
     "detail": {
       "id": 357346,
@@ -320610,22 +320610,6 @@
         "lastUpdatedDate": "Nov 22, 2024 02:50:34 PM EST",
         "applicantTypes": [
           {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
             "id": "13",
             "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
@@ -320634,40 +320618,56 @@
             "description": "For profit organizations other than small businesses"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "23",
+            "description": "Small businesses"
           },
           {
             "id": "00",
             "description": "State governments"
           },
           {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
             "id": "02",
             "description": "City or township governments"
           },
           {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
+            "id": "04",
+            "description": "Special district governments"
           }
         ],
         "fundingInstruments": [
@@ -321060,7 +321060,7 @@
     }
   },
   "357282": {
-    "checked_at": "2026-12-03T09:31:23+00:00",
+    "checked_at": "2026-12-04T12:28:31+00:00",
     "listing_signature": "24062fb781191e427b392baa672ec76baeb0a6801da3a5d49012db58f2370fd4",
     "detail": {
       "id": 357282,
@@ -321376,7 +321376,7 @@
     }
   },
   "357288": {
-    "checked_at": "2026-12-03T09:31:24+00:00",
+    "checked_at": "2026-12-04T12:28:32+00:00",
     "listing_signature": "28ca8a7f4482918e0eb33d4c158d5e4d7413453883bd34770752072a15ef654b",
     "detail": {
       "id": 357288,
@@ -321435,64 +321435,64 @@
         "lastUpdatedDate": "Apr 03, 2025 10:53:08 AM EDT",
         "applicantTypes": [
           {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
             "id": "20",
             "description": "Private institutions of higher education"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           }
         ],
         "fundingInstruments": [
@@ -321641,64 +321641,64 @@
             "lastUpdatedDate": "Nov 21, 2024 10:31:51 AM EST",
             "applicantTypes": [
               {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "05",
-                "description": "Independent school districts"
-              },
-              {
-                "id": "25",
-                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
-              },
-              {
-                "id": "12",
-                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "20",
-                "description": "Private institutions of higher education"
-              },
-              {
                 "id": "23",
                 "description": "Small businesses"
-              },
-              {
-                "id": "11",
-                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               },
               {
                 "id": "01",
                 "description": "County governments"
               },
               {
-                "id": "13",
-                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
               },
               {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
               },
               {
                 "id": "07",
                 "description": "Native American tribal governments (Federally recognized)"
               },
               {
-                "id": "06",
-                "description": "Public and State controlled institutions of higher education"
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               },
               {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
               },
               {
                 "id": "00",
                 "description": "State governments"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
               }
             ],
             "fundingInstruments": [
@@ -321832,64 +321832,64 @@
             "lastUpdatedDate": "Feb 24, 2025 12:00:49 PM EST",
             "applicantTypes": [
               {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "05",
-                "description": "Independent school districts"
-              },
-              {
-                "id": "25",
-                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
-              },
-              {
-                "id": "12",
-                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "20",
-                "description": "Private institutions of higher education"
-              },
-              {
                 "id": "23",
                 "description": "Small businesses"
-              },
-              {
-                "id": "11",
-                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               },
               {
                 "id": "01",
                 "description": "County governments"
               },
               {
-                "id": "13",
-                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
               },
               {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
               },
               {
                 "id": "07",
                 "description": "Native American tribal governments (Federally recognized)"
               },
               {
-                "id": "06",
-                "description": "Public and State controlled institutions of higher education"
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               },
               {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
               },
               {
                 "id": "00",
                 "description": "State governments"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
               }
             ],
             "fundingInstruments": [
@@ -323083,7 +323083,7 @@
     }
   },
   "357307": {
-    "checked_at": "2026-12-03T09:31:25+00:00",
+    "checked_at": "2026-12-04T12:28:33+00:00",
     "listing_signature": "3e7133b3426641d95f9b0cf60e9cc76a1147f1e6e47878faa502214de5de6fcb",
     "detail": {
       "id": 357307,
@@ -323140,24 +323140,20 @@
         "lastUpdatedDate": "Nov 21, 2024 02:17:32 PM EST",
         "applicantTypes": [
           {
-            "id": "01",
-            "description": "County governments"
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "05",
+            "description": "Independent school districts"
           },
           {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
             "id": "11",
@@ -323168,6 +323164,22 @@
             "description": "For profit organizations other than small businesses"
           },
           {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
             "id": "02",
             "description": "City or township governments"
           },
@@ -323176,28 +323188,16 @@
             "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
             "id": "20",
             "description": "Private institutions of higher education"
           },
           {
-            "id": "05",
-            "description": "Independent school districts"
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
           },
           {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
+            "id": "01",
+            "description": "County governments"
           }
         ],
         "fundingInstruments": [
@@ -323335,7 +323335,7 @@
     }
   },
   "357308": {
-    "checked_at": "2026-12-03T09:31:26+00:00",
+    "checked_at": "2026-12-04T12:28:34+00:00",
     "listing_signature": "3391e603715dcd42b8f5c3df754f18e8fbdddacb7f36f0d54f20e8e1dcc6153d",
     "detail": {
       "id": 357308,
@@ -323394,60 +323394,60 @@
         "lastUpdatedDate": "Mar 31, 2025 11:32:40 AM EDT",
         "applicantTypes": [
           {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
+            "id": "20",
+            "description": "Private institutions of higher education"
           },
           {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "01",
-            "description": "County governments"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
             "id": "00",
             "description": "State governments"
           },
           {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           },
           {
             "id": "25",
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
             "id": "08",
             "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
           },
           {
             "id": "06",
@@ -323583,60 +323583,60 @@
                 "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               },
               {
-                "id": "01",
-                "description": "County governments"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
-              },
-              {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
-              },
-              {
-                "id": "00",
-                "description": "State governments"
-              },
-              {
-                "id": "05",
-                "description": "Independent school districts"
-              },
-              {
-                "id": "20",
-                "description": "Private institutions of higher education"
-              },
-              {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
-              },
-              {
-                "id": "25",
-                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-              },
-              {
                 "id": "12",
                 "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "13",
-                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
               },
               {
                 "id": "06",
                 "description": "Public and State controlled institutions of higher education"
               },
               {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
                 "id": "23",
                 "description": "Small businesses"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
               }
             ],
             "fundingInstruments": [
@@ -323743,7 +323743,7 @@
     }
   },
   "357309": {
-    "checked_at": "2026-12-03T09:31:28+00:00",
+    "checked_at": "2026-12-04T12:28:36+00:00",
     "listing_signature": "6f67e72f886c01a92157c21cfef36fbc657360096b6e553577a0633f06282f17",
     "detail": {
       "id": 357309,
@@ -323800,44 +323800,8 @@
         "lastUpdatedDate": "Nov 21, 2024 02:53:59 PM EST",
         "applicantTypes": [
           {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
             "id": "05",
             "description": "Independent school districts"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
           },
           {
             "id": "07",
@@ -323848,16 +323812,52 @@
             "description": "Public housing authorities/Indian housing authorities"
           },
           {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
             "id": "01",
             "description": "County governments"
           },
           {
             "id": "13",
             "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
           }
         ],
         "fundingInstruments": [
@@ -323991,7 +323991,7 @@
     }
   },
   "357250": {
-    "checked_at": "2026-12-03T09:31:29+00:00",
+    "checked_at": "2026-12-04T12:28:37+00:00",
     "listing_signature": "25e66b5fd5748d97294a188c2c5bf4d7e007aeeadad3337725058655aadb2f46",
     "detail": {
       "id": 357250,
@@ -324054,64 +324054,64 @@
         "lastUpdatedDate": "Aug 12, 2025 09:40:32 AM EDT",
         "applicantTypes": [
           {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
+            "id": "05",
+            "description": "Independent school districts"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
             "id": "02",
             "description": "City or township governments"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
             "id": "07",
             "description": "Native American tribal governments (Federally recognized)"
           },
           {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
             "id": "22",
             "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           }
         ],
         "fundingInstruments": [
@@ -324282,54 +324282,6 @@
             "lastUpdatedDate": "Nov 20, 2024 09:56:22 AM EST",
             "applicantTypes": [
               {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
-              },
-              {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
-              },
-              {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
-              },
-              {
-                "id": "12",
-                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "00",
-                "description": "State governments"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "20",
-                "description": "Private institutions of higher education"
-              },
-              {
-                "id": "23",
-                "description": "Small businesses"
-              },
-              {
-                "id": "13",
-                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "06",
-                "description": "Public and State controlled institutions of higher education"
-              },
-              {
-                "id": "05",
-                "description": "Independent school districts"
-              },
-              {
                 "id": "25",
                 "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
               },
@@ -324338,8 +324290,56 @@
                 "description": "County governments"
               },
               {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
                 "id": "11",
                 "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
               }
             ],
             "fundingInstruments": [
@@ -324704,7 +324704,7 @@
     }
   },
   "357259": {
-    "checked_at": "2026-12-03T09:31:30+00:00",
+    "checked_at": "2026-12-04T12:28:38+00:00",
     "listing_signature": "3e19c1746ca6717b88e9a476001c4c62d1147caada5775bc6963c951e196f49f",
     "detail": {
       "id": 357259,
@@ -324761,12 +324761,16 @@
         "lastUpdatedDate": "Nov 20, 2024 01:20:10 PM EST",
         "applicantTypes": [
           {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
+            "id": "04",
+            "description": "Special district governments"
           },
           {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
             "id": "00",
@@ -324777,48 +324781,44 @@
             "description": "City or township governments"
           },
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
             "id": "13",
             "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           }
         ],
         "fundingInstruments": [
@@ -324882,8 +324882,32 @@
         },
         "applicantTypes": [
           {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
           },
           {
             "id": "23",
@@ -324894,40 +324918,16 @@
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
             "id": "01",
             "description": "County governments"
           },
           {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           }
         ],
         "fundingInstruments": [
@@ -325036,44 +325036,16 @@
             },
             "applicantTypes": [
               {
-                "id": "11",
-                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-              },
-              {
-                "id": "23",
-                "description": "Small businesses"
-              },
-              {
-                "id": "25",
-                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-              },
-              {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
-              },
-              {
                 "id": "01",
                 "description": "County governments"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "06",
-                "description": "Public and State controlled institutions of higher education"
-              },
-              {
-                "id": "12",
-                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
               },
               {
                 "id": "22",
                 "description": "For profit organizations other than small businesses"
               },
               {
-                "id": "05",
-                "description": "Independent school districts"
+                "id": "23",
+                "description": "Small businesses"
               },
               {
                 "id": "20",
@@ -325082,6 +325054,34 @@
               {
                 "id": "00",
                 "description": "State governments"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
               }
             ],
             "fundingInstruments": [
@@ -325189,7 +325189,7 @@
     }
   },
   "357157": {
-    "checked_at": "2026-12-03T09:31:31+00:00",
+    "checked_at": "2026-12-04T12:28:39+00:00",
     "listing_signature": "f60499880f9bceafe2993403378441245d12ebf3f19fbdef9374b9bdf9c6976f",
     "detail": {
       "id": 357157,
@@ -325249,64 +325249,64 @@
         "lastUpdatedDate": "Nov 18, 2024 09:29:01 AM EST",
         "applicantTypes": [
           {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
             "id": "01",
             "description": "County governments"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
           },
           {
             "id": "11",
             "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
             "id": "23",
             "description": "Small businesses"
           },
           {
-            "id": "20",
-            "description": "Private institutions of higher education"
+            "id": "04",
+            "description": "Special district governments"
           },
           {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
           },
           {
             "id": "25",
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
           }
         ],
         "fundingInstruments": [
@@ -325444,7 +325444,7 @@
     }
   },
   "357186": {
-    "checked_at": "2026-12-03T09:31:32+00:00",
+    "checked_at": "2026-12-04T12:28:40+00:00",
     "listing_signature": "cda34f4d3b979099fc125f3b36c36def5c41abf806980333bdd0e0a66fd6e448",
     "detail": {
       "id": 357186,
@@ -325504,64 +325504,64 @@
         "lastUpdatedDate": "Nov 25, 2024 11:44:49 AM EST",
         "applicantTypes": [
           {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
             "id": "05",
             "description": "Independent school districts"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
             "id": "00",
             "description": "State governments"
           },
           {
-            "id": "23",
-            "description": "Small businesses"
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
           }
         ],
         "fundingInstruments": [
@@ -325699,64 +325699,64 @@
             "lastUpdatedDate": "Nov 18, 2024 02:11:31 PM EST",
             "applicantTypes": [
               {
-                "id": "23",
-                "description": "Small businesses"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "05",
-                "description": "Independent school districts"
-              },
-              {
-                "id": "11",
-                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-              },
-              {
                 "id": "13",
                 "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
-              },
-              {
-                "id": "06",
-                "description": "Public and State controlled institutions of higher education"
-              },
-              {
-                "id": "00",
-                "description": "State governments"
-              },
-              {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
-              },
-              {
-                "id": "01",
-                "description": "County governments"
-              },
-              {
-                "id": "20",
-                "description": "Private institutions of higher education"
               },
               {
                 "id": "08",
                 "description": "Public housing authorities/Indian housing authorities"
               },
               {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
                 "id": "12",
                 "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
               },
               {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
                 "id": "25",
                 "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
               }
             ],
             "fundingInstruments": [
@@ -325866,7 +325866,7 @@
     }
   },
   "357187": {
-    "checked_at": "2026-12-03T09:31:33+00:00",
+    "checked_at": "2026-12-04T12:28:41+00:00",
     "listing_signature": "55ae0c019a83379af44481e5efbb83e3b0ada92210f0c24f6fcf50128cb4697e",
     "detail": {
       "id": 357187,
@@ -325926,64 +325926,64 @@
         "lastUpdatedDate": "Nov 25, 2024 11:47:10 AM EST",
         "applicantTypes": [
           {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
             "id": "11",
             "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
           },
           {
             "id": "20",
             "description": "Private institutions of higher education"
           },
           {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
             "id": "05",
             "description": "Independent school districts"
           },
           {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
             "id": "04",
             "description": "Special district governments"
           },
           {
-            "id": "02",
-            "description": "City or township governments"
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           }
         ],
         "fundingInstruments": [
@@ -326121,28 +326121,12 @@
             "lastUpdatedDate": "Nov 18, 2024 02:28:01 PM EST",
             "applicantTypes": [
               {
-                "id": "25",
-                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
               },
               {
-                "id": "11",
-                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-              },
-              {
-                "id": "23",
-                "description": "Small businesses"
-              },
-              {
-                "id": "01",
-                "description": "County governments"
-              },
-              {
-                "id": "12",
-                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-              },
-              {
-                "id": "02",
-                "description": "City or township governments"
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
               },
               {
                 "id": "00",
@@ -326153,32 +326137,48 @@
                 "description": "Independent school districts"
               },
               {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
               },
               {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "22",
-                "description": "For profit organizations other than small businesses"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "13",
-                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
               },
               {
                 "id": "20",
                 "description": "Private institutions of higher education"
               },
               {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
                 "id": "06",
                 "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
               }
             ],
             "fundingInstruments": [
@@ -326288,7 +326288,7 @@
     }
   },
   "357192": {
-    "checked_at": "2026-12-03T09:31:34+00:00",
+    "checked_at": "2026-12-04T12:28:42+00:00",
     "listing_signature": "8677bf793c4546cf254f3269c4519786baf7abf4149afd67492658cea947da35",
     "detail": {
       "id": 357192,
@@ -326345,26 +326345,6 @@
         "lastUpdatedDate": "Nov 18, 2024 03:14:12 PM EST",
         "applicantTypes": [
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
             "id": "05",
             "description": "Independent school districts"
           },
@@ -326373,36 +326353,56 @@
             "description": "Native American tribal governments (Federally recognized)"
           },
           {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
-          },
-          {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
+            "id": "01",
+            "description": "County governments"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "01",
-            "description": "County governments"
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
           },
           {
             "id": "22",
             "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
           }
         ],
         "fundingInstruments": [
@@ -326540,7 +326540,7 @@
     }
   },
   "357193": {
-    "checked_at": "2026-12-03T09:31:35+00:00",
+    "checked_at": "2026-12-04T12:28:43+00:00",
     "listing_signature": "71acfa0853302df0490741929bea5ae940d9981375ad0053de7cb3df4537478a",
     "detail": {
       "id": 357193,
@@ -326597,64 +326597,64 @@
         "lastUpdatedDate": "Nov 18, 2024 03:25:41 PM EST",
         "applicantTypes": [
           {
-            "id": "02",
-            "description": "City or township governments"
+            "id": "01",
+            "description": "County governments"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
           },
           {
             "id": "23",
             "description": "Small businesses"
           },
           {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
             "id": "05",
             "description": "Independent school districts"
-          },
-          {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "01",
-            "description": "County governments"
           },
           {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
           },
           {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
           },
           {
             "id": "25",
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
           {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
           },
           {
             "id": "06",
             "description": "Public and State controlled institutions of higher education"
           },
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
           }
         ],
         "fundingInstruments": [
@@ -380385,7 +380385,7 @@
     }
   },
   "364003": {
-    "checked_at": "2026-12-03T09:31:27+00:00",
+    "checked_at": "2026-12-04T12:28:35+00:00",
     "listing_signature": "b449ff5cbfeee4bf9c900d2296486b78de6a96912aa2ea455d547b06d9d984a8",
     "detail": {
       "id": 364003,
@@ -380454,8 +380454,8 @@
             "description": "County governments"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
+            "id": "02",
+            "description": "City or township governments"
           },
           {
             "id": "06",
@@ -380466,20 +380466,20 @@
             "description": "Native American tribal governments (Federally recognized)"
           },
           {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
             "id": "00",
             "description": "State governments"
           },
           {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
             "id": "08",
             "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           }
         ],
         "fundingInstruments": [
@@ -380556,8 +380556,8 @@
             "description": "County governments"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
+            "id": "02",
+            "description": "City or township governments"
           },
           {
             "id": "06",
@@ -380568,20 +380568,20 @@
             "description": "Native American tribal governments (Federally recognized)"
           },
           {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
             "id": "00",
             "description": "State governments"
           },
           {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
             "id": "08",
             "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
           }
         ],
         "fundingInstruments": [
@@ -380699,22 +380699,6 @@
             "awardFloorFormatted": "0",
             "applicantTypes": [
               {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
-              },
-              {
-                "id": "00",
-                "description": "State governments"
-              },
-              {
                 "id": "05",
                 "description": "Independent school districts"
               },
@@ -380727,8 +380711,24 @@
                 "description": "County governments"
               },
               {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
                 "id": "02",
                 "description": "City or township governments"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
               }
             ],
             "fundingInstruments": [
@@ -380823,22 +380823,6 @@
             "lastUpdatedDate": "Nov 12, 2026 09:14:14 AM EST",
             "applicantTypes": [
               {
-                "id": "04",
-                "description": "Special district governments"
-              },
-              {
-                "id": "07",
-                "description": "Native American tribal governments (Federally recognized)"
-              },
-              {
-                "id": "08",
-                "description": "Public housing authorities/Indian housing authorities"
-              },
-              {
-                "id": "00",
-                "description": "State governments"
-              },
-              {
                 "id": "05",
                 "description": "Independent school districts"
               },
@@ -380851,8 +380835,24 @@
                 "description": "County governments"
               },
               {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
                 "id": "02",
                 "description": "City or township governments"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
               }
             ],
             "fundingInstruments": [
@@ -444762,19 +444762,135 @@
     }
   },
   "362108": {
-    "checked_at": "2026-12-03T21:26:11+00:00",
-    "listing_signature": "c897c471a21b29af1b45462bbbde8bbae15d2843452f72428bbb97177823157c",
+    "checked_at": "2026-12-04T12:28:44+00:00",
+    "listing_signature": "7949af70c23f3dcec9de26aa6c5aa2e3d8ae77fa6a21e821efb7c6fae1bf10ef",
     "detail": {
       "id": 362108,
-      "revision": 0,
+      "revision": 3,
       "opportunityNumber": "PAR-28-010",
-      "opportunityTitle": "NIH Pragmatic Trials Conducted in Health Care Systems",
+      "opportunityTitle": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
       "owningAgencyCode": "HHS-NIH11",
       "publisherUid": "1643657692",
       "flag2006": "N",
       "opportunityCategory": {
         "category": "D",
         "description": "Discretionary"
+      },
+      "synopsis": {
+        "opportunityId": 362108,
+        "version": 1,
+        "agencyCode": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyPhone": "301-402-2541",
+        "agencyAddressDesc": "NCCIHDERFunding@nih.gov",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "topAgencyDetails": {
+          "code": "HHS",
+          "seed": "HHS",
+          "agencyName": "Department of Health and Human Services",
+          "agencyCode": "HHS",
+          "topAgencyCode": "HHS"
+        },
+        "agencyContactPhone": "301-402-2541",
+        "agencyContactName": "National Institutes of Health",
+        "agencyContactDesc": "National Center for Complementary and Integrative Health (NCCIH) Division of Extramural Research (DER)\nNCCIHDERFunding@nih.gov",
+        "agencyContactEmail": "NCCIHDERFunding@nih.gov",
+        "agencyContactEmailDesc": "NCCIHDERFunding@nih.gov",
+        "synopsisDesc": "<p>The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different types of health systems and organizations to examine how interventions can be adapted across systems and regions. Results are intended to help decision makers – such as patients, communities, clinicians, administrators, health care systems, and payers – make informed choices to improve individual and population health.</p><p style=\"margin-left:-12px;\">&nbsp;</p><p><br>&nbsp;</p>",
+        "responseDate": "Nov 09, 2029 12:00:00 AM EST",
+        "postingDate": "Dec 04, 2026 12:00:00 AM EST",
+        "archiveDate": "Jan 08, 2030 12:00:00 AM EST",
+        "costSharing": false,
+        "awardCeiling": "none",
+        "awardFloor": "none",
+        "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+        "createTimeStamp": "Dec 04, 2026 06:33:16 AM EST",
+        "createdDate": "Dec 04, 2026 06:33:08 AM EST",
+        "lastUpdatedDate": "Dec 04, 2026 06:33:08 AM EST",
+        "applicantTypes": [
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          }
+        ],
+        "fundingInstruments": [
+          {
+            "id": "CA",
+            "description": "Cooperative Agreement"
+          }
+        ],
+        "fundingActivityCategories": [
+          {
+            "id": "HL",
+            "description": "Health"
+          }
+        ],
+        "responseDateStr": "2029-11-09-00-00-00",
+        "postingDateStr": "2026-12-04-00-00-00",
+        "archiveDateStr": "2030-01-08-00-00-00",
+        "createTimeStampStr": "2026-12-04-06-33-16"
       },
       "agencyDetails": {
         "code": "NIH",
@@ -444792,8 +444908,9 @@
       },
       "forecast": {
         "opportunityId": 362108,
-        "version": 1,
+        "version": 3,
         "postingDate": "Apr 29, 2026 12:00:00 AM EDT",
+        "archiveDate": "Dec 03, 2026 12:00:00 AM EST",
         "forecastDesc": "<p>The National Institutes of Health intends to publish a Notice of Funding Opportunity (NOFO), Pragmatic and Implementation Trials Conducted in Health Care Settings</p><p>This funding opportunity will support large-scale pragmatic trials that test intervention effectiveness in routine clinical care and/or implementation trials that evaluate strategies for delivering interventions within health care settings. These trials are intended to directly inform decision-makers (e.g., patients, clinicians, administrators, policymakers, and payers) about the comparative benefits, burdens, and risks of biomedical or behavioral interventions.</p><p>To enhance real-world relevance and generalizability, applicants are encouraged to:&nbsp;<br>1) Select care settings where the target condition is commonly seen (e.g., emergency departments, primary care, public health clinics).&nbsp;<br>2) Include multiple health system types (e.g., academic centers, federally qualified health centers, integrated networks, VA Medical Centers).&nbsp;<br>3) Assess adaptation across systems and regions to ensure intervention effectiveness and implementation feasibility.</p><p>Interventions under study should be embedded in routine care. Trials may integrate one or more interventions with established efficacy into appropriate health care settings or implement system-level changes to improve health outcomes.</p><p>This phased award will use a milestone-driven cooperative agreement mechanism, supporting a planning phase and a phase for full trial execution.</p><p>Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into this area are encouraged to begin to consider applying for this NOFO.&nbsp;</p>",
         "costSharing": false,
         "agencyContactName": "NCCIH Division of Extramural Research Program Officer",
@@ -444807,9 +444924,10 @@
         "estAwardDate": "Dec 01, 2027 12:00:00 AM EST",
         "estProjectStartDate": "Dec 01, 2027 12:00:00 AM EST",
         "fiscalYear": 2028,
-        "createTimeStamp": "Apr 29, 2026 06:27:10 AM EDT",
+        "modComments": "Updated Archive Date",
+        "createTimeStamp": "Dec 04, 2026 06:33:16 AM EST",
         "createdDate": "Apr 29, 2026 06:27:10 AM EDT",
-        "lastUpdatedDate": "Apr 29, 2026 06:27:10 AM EDT",
+        "lastUpdatedDate": "Dec 04, 2026 06:33:16 AM EST",
         "agencyDetails": {
           "code": "NIH",
           "seed": "HHS-NIH11",
@@ -444819,16 +444937,36 @@
         },
         "applicantTypes": [
           {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
             "id": "07",
             "description": "Native American tribal governments (Federally recognized)"
           },
           {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
             "id": "12",
             "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
           },
           {
             "id": "01",
@@ -444839,28 +444977,8 @@
             "description": "For profit organizations other than small businesses"
           },
           {
-            "id": "08",
-            "description": "Public housing authorities/Indian housing authorities"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
             "id": "05",
             "description": "Independent school districts"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "11",
-            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
-          },
-          {
-            "id": "23",
-            "description": "Small businesses"
           }
         ],
         "fundingInstruments": [
@@ -444876,44 +444994,597 @@
           }
         ],
         "postingDateStr": "2026-04-29-00-00-00",
+        "archiveDateStr": "2026-12-03-00-00-00",
         "estSynopsisPostingDateStr": "2026-11-24-00-00-00",
         "estApplicationResponseDateStr": "2027-02-23-00-00-00",
         "estAwardDateStr": "2027-12-01-00-00-00",
         "estProjectStartDateStr": "2027-12-01-00-00-00",
-        "createTimeStampStr": "2026-04-29-06-27-10"
+        "createTimeStampStr": "2026-12-04-06-33-16"
       },
-      "synopsisAttachmentFolders": [],
+      "synopsisAttachmentFolders": [
+        {
+          "id": 81684,
+          "opportunityId": 362108,
+          "folderType": "Full Announcement",
+          "folderName": "Full Announcement",
+          "zipLobSize": 40874,
+          "createdDate": "Dec 04, 2026 06:33:15 AM EST",
+          "lastUpdatedDate": "Dec 04, 2026 06:33:16 AM EST",
+          "synopsisAttachments": [
+            {
+              "id": 355800,
+              "opportunityId": 362108,
+              "mimeType": "text/html;charset=UTF-8",
+              "fileName": "PAR-28-010-Full-Announcement.html",
+              "fileDescription": "PAR-28-010-Full-Announcement.html",
+              "fileLobSize": 175805,
+              "createdDate": "Dec 04, 2026 06:33:16 AM EST",
+              "synopsisAttFolderId": 81684
+            }
+          ]
+        }
+      ],
       "synopsisDocumentURLs": [],
       "synAttChangeComments": [],
       "cfdas": [
         {
-          "id": 432952,
+          "id": 436431,
           "opportunityId": 362108,
-          "cfdaNumber": "93.213",
-          "programTitle": "Research and Training in Complementary and Integrative Health"
+          "cfdaNumber": "93.1RP",
+          "programTitle": "NIMHD Research - Research Projects (RP)"
+        },
+        {
+          "id": 436425,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.310",
+          "programTitle": "Trans-NIH Research Support"
+        },
+        {
+          "id": 436432,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.313",
+          "programTitle": "NIH Office of Research on Women's Health"
         },
         {
           "id": 432951,
           "opportunityId": 362108,
           "cfdaNumber": "93.473",
           "programTitle": "Complementary and Integrative Health - Research Projects"
+        },
+        {
+          "id": 436433,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.543",
+          "programTitle": "Vision Research - Research Projects"
+        },
+        {
+          "id": 436436,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.8RP",
+          "programTitle": "National Institute of Allergy and Infectious Diseases- Research Projects"
+        },
+        {
+          "id": 436438,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.AA1",
+          "programTitle": "Alcohol Research Programs – Research Projects"
+        },
+        {
+          "id": 436429,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.AGR",
+          "programTitle": "National Institute on Aging Research Projects"
+        },
+        {
+          "id": 436435,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.CA1",
+          "programTitle": "National Cancer Institute Research - Research Projects"
+        },
+        {
+          "id": 436423,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.DA1",
+          "programTitle": "Drug Use and Addiction Research Programs - Research Projects"
+        },
+        {
+          "id": 436424,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.DC1",
+          "programTitle": "Research Related to Deafness and Communication Disorders - Research Project Grants (RPGs)"
+        },
+        {
+          "id": 436422,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.ESR",
+          "programTitle": "Environmental Health Sciences - Research Projects"
+        },
+        {
+          "id": 436437,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.HDR",
+          "programTitle": "Child Health and Human Development Extramural Research Projects"
+        },
+        {
+          "id": 436426,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.HG1",
+          "programTitle": "Human Genome Research - Research Projects"
+        },
+        {
+          "id": 436430,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.HL2",
+          "programTitle": "National Heart, Lung, and Blood Institute - Research Projects"
+        },
+        {
+          "id": 436434,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.KRP",
+          "programTitle": "Diabetes, Digestive, Kidney Extramural Research - Research Projects"
+        },
+        {
+          "id": 436428,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.NR1",
+          "programTitle": "Nursing Research - Research Projects"
+        },
+        {
+          "id": 436427,
+          "opportunityId": 362108,
+          "cfdaNumber": "93.NS1",
+          "programTitle": "Neurosciences and Neurological Disorders – Research Projects (RP)"
         }
       ],
-      "opportunityHistoryDetails": [],
-      "opportunityPkgs": [],
+      "opportunityHistoryDetails": [
+        {
+          "oppHistId": {
+            "opportunityId": 362108,
+            "revision": 0
+          },
+          "opportunityId": 362108,
+          "revision": 0,
+          "opportunityNumber": "PAR-28-010",
+          "opportunityTitle": "NIH Pragmatic Trials Conducted in Health Care Systems",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "1643657692",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 362108,
+              "revision": 0
+            },
+            "opportunityId": 362108,
+            "revision": 0,
+            "version": 1,
+            "postingDate": "Apr 29, 2026 12:00:00 AM EDT",
+            "forecastDesc": "<p>The National Institutes of Health intends to publish a Notice of Funding Opportunity (NOFO), Pragmatic and Implementation Trials Conducted in Health Care Settings</p><p>This funding opportunity will support large-scale pragmatic trials that test intervention effectiveness in routine clinical care and/or implementation trials that evaluate strategies for delivering interventions within health care settings. These trials are intended to directly inform decision-makers (e.g., patients, clinicians, administrators, policymakers, and payers) about the comparative benefits, burdens, and risks of biomedical or behavioral interventions.</p><p>To enhance real-world relevance and generalizability, applicants are encouraged to:&nbsp;<br>1) Select care settings where the target condition is commonly seen (e.g., emergency departments, primary care, public health clinics).&nbsp;<br>2) Include multiple health system types (e.g., academic centers, federally qualified health centers, integrated networks, VA Medical Centers).&nbsp;<br>3) Assess adaptation across systems and regions to ensure intervention effectiveness and implementation feasibility.</p><p>Interventions under study should be embedded in routine care. Trials may integrate one or more interventions with established efficacy into appropriate health care settings or implement system-level changes to improve health outcomes.</p><p>This phased award will use a milestone-driven cooperative agreement mechanism, supporting a planning phase and a phase for full trial execution.</p><p>Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into this area are encouraged to begin to consider applying for this NOFO.&nbsp;</p>",
+            "costSharing": false,
+            "agencyContactName": "NCCIH Division of Extramural Research Program Officer",
+            "agencyContactPhone": "Please contact via e-mail.",
+            "agencyContactEmail": "NCCIHDERFunding@nih.gov",
+            "agencyContactEmailDesc": "NCCIHDERFunding@nih.gov",
+            "agencyCode": "HHS-NIH11",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Nov 24, 2026 12:00:00 AM EST",
+            "estApplicationResponseDate": "Feb 23, 2027 12:00:00 AM EST",
+            "estAwardDate": "Dec 01, 2027 12:00:00 AM EST",
+            "estProjectStartDate": "Dec 01, 2027 12:00:00 AM EST",
+            "fiscalYear": 2028,
+            "createTimeStamp": "Apr 29, 2026 06:27:10 AM EDT",
+            "actionType": "U",
+            "actionDate": "Dec 04, 2026 06:33:08 AM EST",
+            "createdDate": "Apr 29, 2026 06:27:10 AM EDT",
+            "lastUpdatedDate": "Apr 29, 2026 06:27:10 AM EDT",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "applicantTypes": [
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "CA",
+                "description": "Cooperative Agreement"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2026-04-29-00-00-00",
+            "estSynopsisPostingDateStr": "2026-11-24-00-00-00",
+            "estApplicationResponseDateStr": "2027-02-23-00-00-00",
+            "estAwardDateStr": "2027-12-01-00-00-00",
+            "estProjectStartDateStr": "2027-12-01-00-00-00",
+            "createTimeStampStr": "2026-04-29-06-27-10"
+          },
+          "cfdas": [
+            {
+              "id": 432952,
+              "opportunityId": 362108,
+              "revision": 0,
+              "cfdaNumber": "93.213",
+              "programTitle": "Research and Training in Complementary and Integrative Health"
+            },
+            {
+              "id": 432951,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.473",
+              "programTitle": "Complementary and Integrative Health - Research Projects"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": []
+        },
+        {
+          "oppHistId": {
+            "opportunityId": 362108,
+            "revision": 2
+          },
+          "opportunityId": 362108,
+          "revision": 2,
+          "opportunityNumber": "PAR-28-010",
+          "opportunityTitle": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "1643657692",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 362108,
+              "revision": 2
+            },
+            "opportunityId": 362108,
+            "revision": 2,
+            "version": 2,
+            "postingDate": "Apr 29, 2026 12:00:00 AM EDT",
+            "forecastDesc": "<p>The National Institutes of Health intends to publish a Notice of Funding Opportunity (NOFO), Pragmatic and Implementation Trials Conducted in Health Care Settings</p><p>This funding opportunity will support large-scale pragmatic trials that test intervention effectiveness in routine clinical care and/or implementation trials that evaluate strategies for delivering interventions within health care settings. These trials are intended to directly inform decision-makers (e.g., patients, clinicians, administrators, policymakers, and payers) about the comparative benefits, burdens, and risks of biomedical or behavioral interventions.</p><p>To enhance real-world relevance and generalizability, applicants are encouraged to:&nbsp;<br>1) Select care settings where the target condition is commonly seen (e.g., emergency departments, primary care, public health clinics).&nbsp;<br>2) Include multiple health system types (e.g., academic centers, federally qualified health centers, integrated networks, VA Medical Centers).&nbsp;<br>3) Assess adaptation across systems and regions to ensure intervention effectiveness and implementation feasibility.</p><p>Interventions under study should be embedded in routine care. Trials may integrate one or more interventions with established efficacy into appropriate health care settings or implement system-level changes to improve health outcomes.</p><p>This phased award will use a milestone-driven cooperative agreement mechanism, supporting a planning phase and a phase for full trial execution.</p><p>Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into this area are encouraged to begin to consider applying for this NOFO.&nbsp;</p>",
+            "costSharing": false,
+            "agencyContactName": "NCCIH Division of Extramural Research Program Officer",
+            "agencyContactPhone": "Please contact via e-mail.",
+            "agencyContactEmail": "NCCIHDERFunding@nih.gov",
+            "agencyContactEmailDesc": "NCCIHDERFunding@nih.gov",
+            "agencyCode": "HHS-NIH11",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Nov 24, 2026 12:00:00 AM EST",
+            "estApplicationResponseDate": "Feb 23, 2027 12:00:00 AM EST",
+            "estAwardDate": "Dec 01, 2027 12:00:00 AM EST",
+            "estProjectStartDate": "Dec 01, 2027 12:00:00 AM EST",
+            "fiscalYear": 2028,
+            "createTimeStamp": "Dec 04, 2026 06:33:08 AM EST",
+            "actionType": "U",
+            "actionDate": "Dec 04, 2026 06:33:09 AM EST",
+            "createdDate": "Apr 29, 2026 06:27:10 AM EDT",
+            "lastUpdatedDate": "Dec 04, 2026 06:33:08 AM EST",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "applicantTypes": [
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "CA",
+                "description": "Cooperative Agreement"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2026-04-29-00-00-00",
+            "estSynopsisPostingDateStr": "2026-11-24-00-00-00",
+            "estApplicationResponseDateStr": "2027-02-23-00-00-00",
+            "estAwardDateStr": "2027-12-01-00-00-00",
+            "estProjectStartDateStr": "2027-12-01-00-00-00",
+            "createTimeStampStr": "2026-12-04-06-33-08"
+          },
+          "cfdas": [
+            {
+              "id": 436431,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.1RP",
+              "programTitle": "NIMHD Research - Research Projects (RP)"
+            },
+            {
+              "id": 436425,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.310",
+              "programTitle": "Trans-NIH Research Support"
+            },
+            {
+              "id": 436432,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.313",
+              "programTitle": "NIH Office of Research on Women's Health"
+            },
+            {
+              "id": 432951,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.473",
+              "programTitle": "Complementary and Integrative Health - Research Projects"
+            },
+            {
+              "id": 436433,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.543",
+              "programTitle": "Vision Research - Research Projects"
+            },
+            {
+              "id": 436436,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.8RP",
+              "programTitle": "National Institute of Allergy and Infectious Diseases- Research Projects"
+            },
+            {
+              "id": 436438,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.AA1",
+              "programTitle": "Alcohol Research Programs – Research Projects"
+            },
+            {
+              "id": 436429,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.AGR",
+              "programTitle": "National Institute on Aging Research Projects"
+            },
+            {
+              "id": 436435,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.CA1",
+              "programTitle": "National Cancer Institute Research - Research Projects"
+            },
+            {
+              "id": 436423,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.DA1",
+              "programTitle": "Drug Use and Addiction Research Programs - Research Projects"
+            },
+            {
+              "id": 436424,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.DC1",
+              "programTitle": "Research Related to Deafness and Communication Disorders - Research Project Grants (RPGs)"
+            },
+            {
+              "id": 436422,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.ESR",
+              "programTitle": "Environmental Health Sciences - Research Projects"
+            },
+            {
+              "id": 436437,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.HDR",
+              "programTitle": "Child Health and Human Development Extramural Research Projects"
+            },
+            {
+              "id": 436426,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.HG1",
+              "programTitle": "Human Genome Research - Research Projects"
+            },
+            {
+              "id": 436430,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.HL2",
+              "programTitle": "National Heart, Lung, and Blood Institute - Research Projects"
+            },
+            {
+              "id": 436434,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.KRP",
+              "programTitle": "Diabetes, Digestive, Kidney Extramural Research - Research Projects"
+            },
+            {
+              "id": 436428,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.NR1",
+              "programTitle": "Nursing Research - Research Projects"
+            },
+            {
+              "id": 436427,
+              "opportunityId": 362108,
+              "revision": 1,
+              "cfdaNumber": "93.NS1",
+              "programTitle": "Neurosciences and Neurological Disorders – Research Projects (RP)"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": [
+            "revision",
+            "version",
+            "opportunityTitle",
+            "cfdas",
+            "createTimeStamp"
+          ]
+        }
+      ],
+      "opportunityPkgs": [
+        {
+          "id": 294665,
+          "topportunityId": 362108,
+          "familyId": 14,
+          "dialect": "XFDL2.2",
+          "opportunityNumber": "PAR-28-010",
+          "opportunityTitle": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+          "cfdaNumber": "93.473",
+          "openingDate": "2027-01-09",
+          "closingDate": "2029-11-09",
+          "owningAgencyCode": "HHS-NIH11",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "topAgencyDetails": {
+            "code": "HHS",
+            "seed": "HHS",
+            "agencyName": "Department of Health and Human Services",
+            "agencyCode": "HHS",
+            "topAgencyCode": "HHS"
+          },
+          "programTitle": "Complementary and Integrative Health - Research Projects",
+          "contactInfo": "<p>eRA Service Desk</p><p><a href=\"https://www.era.nih.gov/need-help \">https://www.era.nih.gov/need-help&nbsp;</a></p>",
+          "gracePeriod": 35,
+          "competitionId": "FORMS-I",
+          "competitionTitle": "Use for due date on or after January 25, 2025.",
+          "electronicRequired": "Y",
+          "expectedApplicationCount": 100,
+          "openToApplicantType": 1,
+          "isMultiProject": "N",
+          "extension": "pdf",
+          "mimetype": "application/pdf",
+          "lastUpdate": "Dec 04, 2026 06:33:40 AM EST",
+          "workspaceCompatibleFlag": "Y",
+          "packageId": "PKG00294665",
+          "openingDateStr": "2027-01-09-00-00-00",
+          "closingDateStr": "2029-11-09-00-00-00"
+        }
+      ],
       "closedOpportunityPkgs": [],
+      "originalDueDate": "Nov 09, 2029 12:00:00 AM EST",
       "synopsisModifiedFields": [],
-      "forecastModifiedFields": [],
+      "forecastModifiedFields": [
+        "revision",
+        "version",
+        "archiveDate",
+        "modComments"
+      ],
       "errorMessages": [],
       "synPostDateInPast": true,
-      "docType": "forecast",
-      "forecastHistCount": 0,
+      "docType": "synopsis",
+      "forecastHistCount": 2,
       "synopsisHistCount": 0,
       "assistCompatible": false,
       "assistURL": "",
       "relatedOpps": [],
       "draftMode": "N",
-      "ost": "FORECASTED"
+      "ost": "POSTED"
     }
   },
   "362097": {
