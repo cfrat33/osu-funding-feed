@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T12:28:44+00:00",
+  "checked_at": "2026-12-04T15:23:20+00:00",
   "complete": true,
   "records": [
     {
@@ -6413,20 +6413,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.242"
-      ]
-    },
-    {
-      "id": "361522",
-      "number": "PAR-27-007",
-      "title": "Clinical Trials and Ancillary Studies Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 - Clinical Trial Required)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/16/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.853"
       ]
     },
     {
@@ -13523,20 +13509,6 @@
       ]
     },
     {
-      "id": "363660",
-      "number": "DFOP0019410",
-      "title": "U.S.-Africa Strategic Investment Program",
-      "agencyCode": "DOS-AF",
-      "agency": "Bureau of African Affairs",
-      "openDate": "08/19/2026",
-      "closeDate": "05/31/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "19.989"
-      ]
-    },
-    {
       "id": "353710",
       "number": "PA-24-191",
       "title": "Mentored Quantitative Research Development Award (Parent K25 Independent Clinical Trial Not Allowed)",
@@ -14595,20 +14567,6 @@
       ]
     },
     {
-      "id": "363687",
-      "number": "HRSA-27-043",
-      "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/21/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.690"
-      ]
-    },
-    {
       "id": "364340",
       "number": "NHTSA-693JJ927R000014-FY27",
       "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
@@ -14620,6 +14578,20 @@
       "docType": "synopsis",
       "cfdaList": [
         "20.614"
+      ]
+    },
+    {
+      "id": "363687",
+      "number": "HRSA-27-043",
+      "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "08/21/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.690"
       ]
     },
     {
@@ -14651,6 +14623,31 @@
         "93.310",
         "93.473",
         "93.ESR"
+      ]
+    },
+    {
+      "id": "361522",
+      "number": "PAR-28-087",
+      "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/04/2026",
+      "closeDate": "11/07/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.8RP",
+        "93.NS1",
+        "93.1RP",
+        "93.DA1",
+        "93.WHR",
+        "93.HL2",
+        "93.AGR",
+        "93.CA1",
+        "93.HG1",
+        "93.HDR",
+        "93.543",
+        "93.NR1"
       ]
     }
   ]
