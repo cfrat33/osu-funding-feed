@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:28:39+00:00",
+  "checked_at": "2026-12-05T06:30:00+00:00",
   "complete": true,
   "records": [
     {
@@ -2197,43 +2197,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.865"
-      ]
-    },
-    {
-      "id": "355439",
-      "number": "RFA-OD-24-011",
-      "title": "NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "07/17/2024",
-      "closeDate": "12/04/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.113",
-        "93.837",
-        "93.310",
-        "93.879",
-        "93.172",
-        "93.233",
-        "93.840",
-        "93.865",
-        "93.286",
-        "93.847",
-        "93.838",
-        "93.307",
-        "93.398",
-        "93.867",
-        "93.273",
-        "93.396",
-        "93.839",
-        "93.213",
-        "93.242",
-        "93.866",
-        "93.279",
-        "93.853",
-        "93.121",
-        "93.846"
       ]
     },
     {
@@ -8222,20 +8185,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.073"
-      ]
-    },
-    {
-      "id": "361876",
-      "number": "USDA-AMS-TM-SCMP-G-26-0020",
-      "title": "Specialty Crop Multi-State Grant Program 2026",
-      "agencyCode": "USDA-AMS",
-      "agency": "Agricultural Marketing Service",
-      "openDate": "04/13/2026",
-      "closeDate": "12/04/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "10.170"
       ]
     },
     {
@@ -14563,29 +14512,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.859"
-      ]
-    },
-    {
-      "id": "353055",
-      "number": "RFA-NS-24-031",
-      "title": "BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/19/2024",
-      "closeDate": "12/04/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.279",
-        "93.242",
-        "93.865",
-        "93.286",
-        "93.853",
-        "93.867",
-        "93.866",
-        "93.173",
-        "93.213",
-        "93.273"
       ]
     },
     {
