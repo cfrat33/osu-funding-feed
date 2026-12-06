@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T03:25:41+00:00",
+  "checked_at": "2026-12-06T06:34:20+00:00",
   "complete": true,
   "records": [
     {
@@ -14512,20 +14512,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.859"
-      ]
-    },
-    {
-      "id": "356620",
-      "number": "PAR-25-020",
-      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "10/02/2024",
-      "closeDate": "12/05/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.173"
       ]
     },
     {
