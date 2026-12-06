@@ -1,28 +1,5 @@
 [
   {
-    "started_at": "2026-12-03T15:29:20+00:00",
-    "schedule": "Every 3 hours, best effort",
-    "scope": "Grants.gov posted and forecast opportunities listing higher-education or unrestricted eligibility. Other sources are not independently collected.",
-    "status": "success",
-    "errors": [],
-    "source_listing_count": 905,
-    "details_due": 190,
-    "finished_at": "2026-12-03T15:32:34+00:00",
-    "request_count": 195,
-    "elapsed_seconds": 194.4,
-    "details_checked": 190,
-    "excluded_test_records": 0,
-    "coverage": {
-      "listing_complete": true,
-      "listed_records": 905,
-      "detailed_active_records": 905,
-      "pending_detail_records": 0,
-      "details_checked_this_run": 190,
-      "details_due_this_run": 190,
-      "detail_refresh_ttl_hours": 24
-    }
-  },
-  {
     "started_at": "2026-12-03T18:31:47+00:00",
     "schedule": "Every 3 hours, best effort",
     "scope": "Grants.gov posted and forecast opportunities listing higher-education or unrestricted eligibility. Other sources are not independently collected.",
@@ -548,6 +525,29 @@
       "pending_detail_records": 0,
       "details_checked_this_run": 27,
       "details_due_this_run": 27,
+      "detail_refresh_ttl_hours": 24
+    }
+  },
+  {
+    "started_at": "2026-12-06T15:22:02+00:00",
+    "schedule": "Every 3 hours, best effort",
+    "scope": "Grants.gov posted and forecast opportunities listing higher-education or unrestricted eligibility. Other sources are not independently collected.",
+    "status": "success",
+    "errors": [],
+    "source_listing_count": 903,
+    "details_due": 150,
+    "finished_at": "2026-12-06T15:24:36+00:00",
+    "request_count": 155,
+    "elapsed_seconds": 154.6,
+    "details_checked": 150,
+    "excluded_test_records": 0,
+    "coverage": {
+      "listing_complete": true,
+      "listed_records": 903,
+      "detailed_active_records": 903,
+      "pending_detail_records": 0,
+      "details_checked_this_run": 150,
+      "details_due_this_run": 150,
       "detail_refresh_ttl_hours": 24
     }
   }
