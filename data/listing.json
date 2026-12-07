@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T12:29:24+00:00",
+  "checked_at": "2026-12-07T15:23:46+00:00",
   "complete": true,
   "records": [
     {
@@ -5490,34 +5490,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.313"
-      ]
-    },
-    {
-      "id": "360622",
-      "number": "RFA-DK-27-124",
-      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/18/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.847"
-      ]
-    },
-    {
-      "id": "360621",
-      "number": "RFA-DK-27-116",
-      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/18/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.847"
       ]
     },
     {
@@ -14557,6 +14529,34 @@
       ]
     },
     {
+      "id": "360622",
+      "number": "RFA-DK-28-215",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.KRC"
+      ]
+    },
+    {
+      "id": "360621",
+      "number": "RFA-DK-28-212",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "03/05/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.KRC"
+      ]
+    },
+    {
       "id": "363861",
       "number": "RFA-ES-27-009",
       "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
@@ -14572,6 +14572,34 @@
         "93.8RP",
         "93.AR1",
         "93.HDR"
+      ]
+    },
+    {
+      "id": "364349",
+      "number": "RFA-HG-28-009",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.HG1"
+      ]
+    },
+    {
+      "id": "364350",
+      "number": "RFA-HG-28-010",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.HG3"
       ]
     }
   ]
