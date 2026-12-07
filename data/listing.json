@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T18:28:15+00:00",
+  "checked_at": "2026-12-07T21:22:30+00:00",
   "complete": true,
   "records": [
     {
@@ -5091,20 +5091,6 @@
       ]
     },
     {
-      "id": "360385",
-      "number": "RFA-NS-25-031",
-      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "08/28/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.853"
-      ]
-    },
-    {
       "id": "360375",
       "number": "PAR-26-052",
       "title": "Dental Primary Care Practice-Based Research Network: Clinical Trial or Observational Study Planning and Implementation Cooperative Agreement",
@@ -5789,20 +5775,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.172"
-      ]
-    },
-    {
-      "id": "361451",
-      "number": "RFA-NS-26-031",
-      "title": "Exposomic Contributions to ADRD Pathology and Resilience",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.853"
       ]
     },
     {
@@ -8041,20 +8013,6 @@
       ]
     },
     {
-      "id": "363052",
-      "number": "RFA-DK-28-112",
-      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.847"
-      ]
-    },
-    {
       "id": "363107",
       "number": "RFA-RM-28-010",
       "title": "Bridge2AI Network for AI Health Science",
@@ -8914,20 +8872,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.832"
-      ]
-    },
-    {
-      "id": "362957",
-      "number": "RFA-AI-28-006",
-      "title": "Clinical Data, Safety and Statistical Centers (CDSSC)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/24/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.855"
       ]
     },
     {
@@ -11314,20 +11258,6 @@
       ]
     },
     {
-      "id": "363684",
-      "number": "26-516",
-      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "08/21/2026",
-      "closeDate": "10/27/2076",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.050"
-      ]
-    },
-    {
       "id": "361380",
       "number": "RFA-EB-28-004",
       "title": "NextTech: Translational Development of Next-Generation Diagnostic and Therapeutic Devices (R18 Clinical Trial Not Allowed)",
@@ -12672,20 +12602,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.HG3"
-      ]
-    },
-    {
-      "id": "324369",
-      "number": "PD-20-144Y",
-      "title": "Foundational Research in Robotics (FRR)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "02/12/2020",
-      "closeDate": "11/10/2076",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.041"
       ]
     },
     {
@@ -14312,20 +14228,6 @@
       ]
     },
     {
-      "id": "359656",
-      "number": "PAR-26-138",
-      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "02/05/2026",
-      "closeDate": "01/26/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.859"
-      ]
-    },
-    {
       "id": "363806",
       "number": "TI-27-001",
       "title": "Providers Clinical Support System &ndash; Universities",
@@ -14473,6 +14375,86 @@
       ]
     },
     {
+      "id": "363052",
+      "number": "RFA-DK-28-112",
+      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "05/30/2030",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.KRC"
+      ]
+    },
+    {
+      "id": "360385",
+      "number": "RFA-NS-28-017",
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "09/28/2028",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.CA1",
+        "93.AGR",
+        "93.HEA",
+        "93.DE1",
+        "93.HDR",
+        "93.KRP",
+        "93.HL2",
+        "93.473",
+        "93.AA1",
+        "93.AR1"
+      ]
+    },
+    {
+      "id": "362957",
+      "number": "RFA-AI-28-006",
+      "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "06/17/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.8RP"
+      ]
+    },
+    {
+      "id": "324369",
+      "number": "PD-20-144Y",
+      "title": "Foundational Research in Robotics (FRR)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "02/12/2020",
+      "closeDate": "",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.041",
+        "47.070"
+      ]
+    },
+    {
+      "id": "363684",
+      "number": "26-516",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "08/21/2026",
+      "closeDate": "12/07/2076",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.050"
+      ]
+    },
+    {
       "id": "364134",
       "number": "HHS-2027-ACF-ORR-ZU-0045",
       "title": "Residential Services for Unaccompanied Alien Children",
@@ -14576,6 +14558,35 @@
       ]
     },
     {
+      "id": "359732",
+      "number": "PAR-27-082",
+      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "05/07/2026",
+      "closeDate": "12/07/2026",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.855"
+      ]
+    },
+    {
+      "id": "361451",
+      "number": "RFA-NS-28-018",
+      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "10/21/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AGR",
+        "93.NS1"
+      ]
+    },
+    {
       "id": "358821",
       "number": "RFA-AA-28-005",
       "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
@@ -14615,20 +14626,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.AA5"
-      ]
-    },
-    {
-      "id": "359732",
-      "number": "PAR-27-082",
-      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/07/2026",
-      "closeDate": "12/07/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.855"
       ]
     }
   ]
