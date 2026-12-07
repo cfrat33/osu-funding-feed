@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T15:23:46+00:00",
+  "checked_at": "2026-12-07T18:28:15+00:00",
   "complete": true,
   "records": [
     {
@@ -1147,48 +1147,6 @@
         "93.394",
         "93.172",
         "93.286"
-      ]
-    },
-    {
-      "id": "358826",
-      "number": "NOT-AA-25-010",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24) (Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/05/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
-      ]
-    },
-    {
-      "id": "358821",
-      "number": "NOT-AA-25-009",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24) (Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/06/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
-      ]
-    },
-    {
-      "id": "358827",
-      "number": "NOT-AA-25-011",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/06/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
       ]
     },
     {
@@ -5834,20 +5792,6 @@
       ]
     },
     {
-      "id": "361452",
-      "number": "RFA-NS-26-032",
-      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer&rsquo;s disease-related dementias (ADRD)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.853"
-      ]
-    },
-    {
       "id": "361451",
       "number": "RFA-NS-26-031",
       "title": "Exposomic Contributions to ADRD Pathology and Resilience",
@@ -6014,20 +5958,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "12.630"
-      ]
-    },
-    {
-      "id": "361205",
-      "number": "RFA-DA-27-011",
-      "title": "BRAIN Initiative: Brain-Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "01/26/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.372"
       ]
     },
     {
@@ -6286,54 +6216,6 @@
       "id": "362315",
       "number": "PAR-28-016",
       "title": "Intervention Research to Improve Native American Health",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/07/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.279"
-      ]
-    },
-    {
-      "id": "362276",
-      "number": "PAR-27-088",
-      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/06/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.397",
-        "93.394",
-        "93.393",
-        "93.398",
-        "93.395",
-        "93.396",
-        "93.399"
-      ]
-    },
-    {
-      "id": "359732",
-      "number": "PAR-27-082",
-      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/07/2026",
-      "closeDate": "05/25/2029",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.855"
-      ]
-    },
-    {
-      "id": "362313",
-      "number": "RFA-DA-27-012",
-      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System",
       "agencyCode": "HHS-NIH11",
       "agency": "National Institutes of Health",
       "openDate": "05/07/2026",
@@ -7339,21 +7221,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "43.012"
-      ]
-    },
-    {
-      "id": "359073",
-      "number": "PAR-27-049",
-      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/12/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.846",
-        "93.866"
       ]
     },
     {
@@ -10532,20 +10399,6 @@
       ]
     },
     {
-      "id": "363749",
-      "number": "CDC-RFA-JG-27-0070",
-      "title": "Capacity Building for National Immunization Programs in the Eastern Mediterranean Region",
-      "agencyCode": "HHS-CDC-GHC",
-      "agency": "Centers for Disease Control-GHC",
-      "openDate": "08/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.318"
-      ]
-    },
-    {
       "id": "360393",
       "number": "PAR-28-062",
       "title": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
@@ -12539,20 +12392,6 @@
       ]
     },
     {
-      "id": "363591",
-      "number": "CDC-RFA-JG-27-0069",
-      "title": "Capacity Building for Global, Regional, and National Immunization Programs",
-      "agencyCode": "HHS-CDC-GHC",
-      "agency": "Centers for Disease Control-GHC",
-      "openDate": "08/14/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.318"
-      ]
-    },
-    {
       "id": "363115",
       "number": "RFA-TS-27-018",
       "title": "Identify and Evaluate Potential Risk Factors for Amyotrophic Lateral Sclerosis (ALS)",
@@ -14515,6 +14354,125 @@
       ]
     },
     {
+      "id": "361205",
+      "number": "RFA-DA-28-014",
+      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "10/13/2028",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AGR",
+        "93.473",
+        "93.BZ1",
+        "93.DA1",
+        "93.00S",
+        "93.24R",
+        "93.543"
+      ]
+    },
+    {
+      "id": "362313",
+      "number": "RFA-DA-28-015",
+      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/09/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AGR",
+        "93.24R",
+        "93.DE1",
+        "93.BZ1",
+        "93.DA1",
+        "93.ESR",
+        "93.543"
+      ]
+    },
+    {
+      "id": "359073",
+      "number": "PAR-28-102",
+      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "10/15/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AR1",
+        "93.ADR",
+        "93.HG1",
+        "93.DC1",
+        "93.ESR",
+        "93.NR1",
+        "93.HL2",
+        "93.00S",
+        "93.8RP",
+        "93.AGR"
+      ]
+    },
+    {
+      "id": "362276",
+      "number": "PAR-28-069",
+      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/15/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.CA5"
+      ]
+    },
+    {
+      "id": "364351",
+      "number": "F27AS00018",
+      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "agencyCode": "DOI-FWS",
+      "agency": "Fish and Wildlife Service",
+      "openDate": "12/07/2026",
+      "closeDate": "03/13/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "15.637"
+      ]
+    },
+    {
+      "id": "363591",
+      "number": "CDC-RFA-JG-27-0069",
+      "title": "Capacity Building for Global, Regional, and National Immunization Programs",
+      "agencyCode": "HHS-CDC-GHC",
+      "agency": "Centers for Disease Control-GHC",
+      "openDate": "08/14/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.318"
+      ]
+    },
+    {
+      "id": "363749",
+      "number": "CDC-RFA-JG-27-0070",
+      "title": "Capacity Building for National Immunization Programs in the Eastern Mediterranean Region",
+      "agencyCode": "HHS-CDC-GHC",
+      "agency": "Centers for Disease Control-GHC",
+      "openDate": "08/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.318"
+      ]
+    },
+    {
       "id": "364134",
       "number": "HHS-2027-ACF-ORR-ZU-0045",
       "title": "Residential Services for Unaccompanied Alien Children",
@@ -14600,6 +14558,77 @@
       "docType": "forecast",
       "cfdaList": [
         "93.HG3"
+      ]
+    },
+    {
+      "id": "361452",
+      "number": "RFA-NS-28-015",
+      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AGR",
+        "93.NS1"
+      ]
+    },
+    {
+      "id": "358821",
+      "number": "RFA-AA-28-005",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AA5"
+      ]
+    },
+    {
+      "id": "358827",
+      "number": "RFA-AA-28-007",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AA1"
+      ]
+    },
+    {
+      "id": "358826",
+      "number": "RFA-AA-28-006",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AA5"
+      ]
+    },
+    {
+      "id": "359732",
+      "number": "PAR-27-082",
+      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "05/07/2026",
+      "closeDate": "12/07/2026",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.855"
       ]
     }
   ]
