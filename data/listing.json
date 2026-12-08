@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T21:22:30+00:00",
+  "checked_at": "2026-12-08T00:40:24+00:00",
   "complete": true,
   "records": [
     {
@@ -14426,21 +14426,6 @@
       ]
     },
     {
-      "id": "324369",
-      "number": "PD-20-144Y",
-      "title": "Foundational Research in Robotics (FRR)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "02/12/2020",
-      "closeDate": "",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.041",
-        "47.070"
-      ]
-    },
-    {
       "id": "363684",
       "number": "26-516",
       "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
@@ -14626,6 +14611,21 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.AA5"
+      ]
+    },
+    {
+      "id": "324369",
+      "number": "PD-20-144Y",
+      "title": "Foundational Research in Robotics (FRR)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "02/12/2020",
+      "closeDate": "",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.041",
+        "47.070"
       ]
     }
   ]
