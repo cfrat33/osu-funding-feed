@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T03:28:32+00:00",
+  "checked_at": "2026-12-08T06:36:50+00:00",
   "complete": true,
   "records": [
     {
@@ -9026,20 +9026,6 @@
       ]
     },
     {
-      "id": "362982",
-      "number": "2027FCAHDOM01",
-      "title": "NEA Arts and Artifacts Domestic Indemnity Program 1, FY2027 (12/26)",
-      "agencyCode": "NEA",
-      "agency": "National Endowment for the Arts",
-      "openDate": "06/26/2026",
-      "closeDate": "12/07/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.201"
-      ]
-    },
-    {
       "id": "362947",
       "number": "RFA-MH-28-110",
       "title": "BRAIN Initiative: Development and Validation of Novel Tools and New Approaches for Neuroscience Research",
@@ -12661,20 +12647,6 @@
       ]
     },
     {
-      "id": "364026",
-      "number": "DE-FOA-0003577",
-      "title": "Silcon Carbide Cladding Lead Test Rod Development-Phase 1",
-      "agencyCode": "DOE-ID",
-      "agency": "Idaho Field Office",
-      "openDate": "10/05/2026",
-      "closeDate": "12/07/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "81.121"
-      ]
-    },
-    {
       "id": "361997",
       "number": "CDC-RFA-CK-27-0007",
       "title": "Centers of Excellence in Healthcare Quality and Safety",
@@ -14540,20 +14512,6 @@
       "cfdaList": [
         "93.AGR",
         "93.NS1"
-      ]
-    },
-    {
-      "id": "359732",
-      "number": "PAR-27-082",
-      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/07/2026",
-      "closeDate": "12/07/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.855"
       ]
     },
     {
