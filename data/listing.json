@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T09:28:01+00:00",
+  "checked_at": "2026-12-08T12:28:26+00:00",
   "complete": true,
   "records": [
     {
@@ -14530,9 +14530,38 @@
       ]
     },
     {
+      "id": "324369",
+      "number": "PD-20-144Y",
+      "title": "Foundational Research in Robotics (FRR)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "02/12/2020",
+      "closeDate": "",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.041",
+        "47.070"
+      ]
+    },
+    {
       "id": "358821",
       "number": "RFA-AA-28-005",
       "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.AA5"
+      ]
+    },
+    {
+      "id": "358826",
+      "number": "RFA-AA-28-006",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
       "agencyCode": "HHS-NIH11",
       "agency": "National Institutes of Health",
       "openDate": "12/07/2026",
@@ -14555,35 +14584,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.AA1"
-      ]
-    },
-    {
-      "id": "358826",
-      "number": "RFA-AA-28-006",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/07/2026",
-      "closeDate": "02/10/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.AA5"
-      ]
-    },
-    {
-      "id": "324369",
-      "number": "PD-20-144Y",
-      "title": "Foundational Research in Robotics (FRR)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "02/12/2020",
-      "closeDate": "",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.041",
-        "47.070"
       ]
     }
   ]
