@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T03:33:42+00:00",
+  "checked_at": "2026-12-09T06:43:32+00:00",
   "complete": true,
   "records": [
     {
@@ -10697,20 +10697,6 @@
       ]
     },
     {
-      "id": "360753",
-      "number": "RFA-OH-26-015",
-      "title": "Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "05/08/2026",
-      "closeDate": "12/08/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "360562",
       "number": "RFA-DA-28-013",
       "title": "Neural Ensembles &amp; Used Substances (NExUS) Collaboratory: Building a Multimodal Inventory of Cell Ensembles Encoding the Effects of Addictive Substances (U01 Clinical Trial Not Allowed)",
@@ -11676,20 +11662,6 @@
       "cfdaList": [
         "47.075",
         "93.859"
-      ]
-    },
-    {
-      "id": "364163",
-      "number": "O-BJA-2026-172771",
-      "title": "BJA FY 2026 Postconviction Testing of DNA Evidence",
-      "agencyCode": "USDOJ-OJP-BJA",
-      "agency": "Bureau of Justice Assistance",
-      "openDate": "10/28/2026",
-      "closeDate": "12/08/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "16.820"
       ]
     },
     {
@@ -14555,21 +14527,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.8RP"
-      ]
-    },
-    {
-      "id": "324369",
-      "number": "PD-20-144Y",
-      "title": "Foundational Research in Robotics (FRR)",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "02/12/2020",
-      "closeDate": "",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.041",
-        "47.070"
       ]
     },
     {
