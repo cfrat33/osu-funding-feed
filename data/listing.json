@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T15:24:29+00:00",
+  "checked_at": "2026-12-10T18:31:09+00:00",
   "complete": true,
   "records": [
     {
@@ -4206,20 +4206,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.113"
-      ]
-    },
-    {
-      "id": "360546",
-      "number": "RFA-OD-26-006",
-      "title": "High-Priority Research in Tobacco Regulatory Science (Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/09/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.077"
       ]
     },
     {
@@ -8668,34 +8654,6 @@
       "id": "363970",
       "number": "HHS-2027-ACL-NIDILRR-DPTB-0311",
       "title": "Traumatic Brain Injury Model Systems Centers",
-      "agencyCode": "HHS-ACL",
-      "agency": "Administration for Community Living",
-      "openDate": "09/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.433"
-      ]
-    },
-    {
-      "id": "363971",
-      "number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
-      "title": "Field Initiated Projects Program (Development)",
-      "agencyCode": "HHS-ACL",
-      "agency": "Administration for Community Living",
-      "openDate": "09/25/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.433"
-      ]
-    },
-    {
-      "id": "363972",
-      "number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
-      "title": "Field Initiated Projects Program (Research)",
       "agencyCode": "HHS-ACL",
       "agency": "Administration for Community Living",
       "openDate": "09/25/2026",
@@ -14631,6 +14589,50 @@
       "docType": "forecast",
       "cfdaList": [
         "93.AG3"
+      ]
+    },
+    {
+      "id": "363971",
+      "number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
+      "title": "Field Initiated Projects Program (Development)",
+      "agencyCode": "HHS-ACL",
+      "agency": "Administration for Community Living",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.433"
+      ]
+    },
+    {
+      "id": "363972",
+      "number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
+      "title": "Field Initiated Projects Program (Research)",
+      "agencyCode": "HHS-ACL",
+      "agency": "Administration for Community Living",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.433"
+      ]
+    },
+    {
+      "id": "360546",
+      "number": "RFA-OD-27-007",
+      "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/10/2026",
+      "closeDate": "02/11/2028",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.HL2",
+        "93.678",
+        "93.DA1"
       ]
     }
   ]
