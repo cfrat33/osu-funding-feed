@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T03:31:45+00:00",
+  "checked_at": "2026-12-10T06:42:29+00:00",
   "complete": true,
   "records": [
     {
@@ -8419,20 +8419,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.989"
-      ]
-    },
-    {
-      "id": "363880",
-      "number": "20261209-EDK-EDU",
-      "title": "Landmarks of History and Culture and Summer Institutes",
-      "agencyCode": "NEH",
-      "agency": "National Endowment for the Humanities",
-      "openDate": "09/17/2026",
-      "closeDate": "12/09/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.039"
       ]
     },
     {
