@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T21:24:31+00:00",
+  "checked_at": "2026-12-11T00:49:31+00:00",
   "complete": true,
   "records": [
     {
@@ -14661,6 +14661,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.CA2"
+      ]
+    },
+    {
+      "id": "363159",
+      "number": "HRSA-27-077",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/10/2026",
+      "closeDate": "01/25/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.917"
       ]
     }
   ]
