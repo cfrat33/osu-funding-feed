@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T18:29:05+00:00",
+  "checked_at": "2026-12-11T21:24:20+00:00",
   "complete": true,
   "records": [
     {
@@ -7649,20 +7649,6 @@
       ]
     },
     {
-      "id": "363523",
-      "number": "HRSA-27-023",
-      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.870"
-      ]
-    },
-    {
       "id": "363532",
       "number": "HRSA-27-027",
       "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
@@ -8972,20 +8958,6 @@
       ]
     },
     {
-      "id": "363533",
-      "number": "HRSA-27-033",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
       "id": "362946",
       "number": "RFA-AI-28-005",
       "title": "Immune Tolerance Network (UM1 Clinical Trial Required)",
@@ -10249,20 +10221,6 @@
       ]
     },
     {
-      "id": "363693",
-      "number": "HRSA-27-037",
-      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
       "id": "363695",
       "number": "PAR-28-060",
       "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
@@ -10317,20 +10275,6 @@
       "cfdaList": [
         "93.307",
         "93.310"
-      ]
-    },
-    {
-      "id": "363407",
-      "number": "HRSA-27-028",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.688"
       ]
     },
     {
@@ -10835,20 +10779,6 @@
       ]
     },
     {
-      "id": "363412",
-      "number": "HRSA-27-038",
-      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
       "id": "363413",
       "number": "HRSA-27-057",
       "title": "Family-to-Family Health Information Centers (F2F HIC)",
@@ -10860,34 +10790,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.504"
-      ]
-    },
-    {
-      "id": "363410",
-      "number": "HRSA-27-034",
-      "title": "Leadership Education in Adolescent Health (LEAH)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
-      "id": "363411",
-      "number": "HRSA-27-036",
-      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
       ]
     },
     {
@@ -11999,20 +11901,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "81.122"
-      ]
-    },
-    {
-      "id": "363409",
-      "number": "HRSA-27-031",
-      "title": "Fetal, Infant, and Child Death Review Program",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
       ]
     },
     {
@@ -14608,6 +14496,118 @@
       ]
     },
     {
+      "id": "363693",
+      "number": "HRSA-27-037",
+      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "363412",
+      "number": "HRSA-27-038",
+      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "364390",
+      "number": "HRSA-27-086",
+      "title": "Pediatric Pulmonary Centers (PPC) Program",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "363523",
+      "number": "HRSA-27-023",
+      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "08/10/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.870"
+      ]
+    },
+    {
+      "id": "364391",
+      "number": "HRSA-27-024",
+      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.877"
+      ]
+    },
+    {
+      "id": "363694",
+      "number": "HRSA-27-050",
+      "title": "Children and Youth with Special Health Care Needs Research Network",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "363407",
+      "number": "HRSA-27-028",
+      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.688"
+      ]
+    },
+    {
+      "id": "363411",
+      "number": "HRSA-27-036",
+      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
       "id": "361284",
       "number": "RFA-LM-28-002",
       "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
@@ -14636,6 +14636,34 @@
       ]
     },
     {
+      "id": "360582",
+      "number": "RFA-HD-28-007",
+      "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/11/2026",
+      "closeDate": "06/01/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.HDT"
+      ]
+    },
+    {
+      "id": "364385",
+      "number": "HRSA-27-035",
+      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.877"
+      ]
+    },
+    {
       "id": "364172",
       "number": "FA955027S0001",
       "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
@@ -14650,17 +14678,59 @@
       ]
     },
     {
-      "id": "360582",
-      "number": "RFA-HD-28-007",
-      "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/11/2026",
-      "closeDate": "06/01/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
+      "id": "363409",
+      "number": "HRSA-27-031",
+      "title": "Fetal, Infant, and Child Death Review Program",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
       "cfdaList": [
-        "93.HDT"
+        "93.110"
+      ]
+    },
+    {
+      "id": "364392",
+      "number": "HRSA-27-032",
+      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.127"
+      ]
+    },
+    {
+      "id": "363533",
+      "number": "HRSA-27-033",
+      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "08/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "363410",
+      "number": "HRSA-27-034",
+      "title": "Leadership Education in Adolescent Health (LEAH)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
       ]
     }
   ]
