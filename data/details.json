@@ -490233,19 +490233,140 @@
     }
   },
   "360582": {
-    "checked_at": "2026-12-11T12:35:19+00:00",
-    "listing_signature": "8e4664d81fbef8de8aee924787cf70f8a87363adaddd34d8b58d53486157b213",
+    "checked_at": "2026-12-11T18:29:05+00:00",
+    "listing_signature": "c19ad416f8dff869886a60f8495340588015026412628c5bcd02f863b61264d8",
     "detail": {
       "id": 360582,
-      "revision": 0,
-      "opportunityNumber": "RFA-HD-27-005",
-      "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program",
+      "revision": 5,
+      "opportunityNumber": "RFA-HD-28-007",
+      "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
       "owningAgencyCode": "HHS-NIH11",
-      "publisherUid": "85078824959489933389587371192040018034",
+      "listed": "L",
+      "publisherUid": "1643657692",
+      "modifiedComments": "NOFO FON updated",
       "flag2006": "N",
       "opportunityCategory": {
         "category": "D",
         "description": "Discretionary"
+      },
+      "synopsis": {
+        "opportunityId": 360582,
+        "version": 1,
+        "agencyCode": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyPhone": "301-402-2541",
+        "agencyAddressDesc": "nichd_pdb_nofos@mail.nih.gov",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "topAgencyDetails": {
+          "code": "HHS",
+          "seed": "HHS",
+          "agencyName": "Department of Health and Human Services",
+          "agencyCode": "HHS",
+          "topAgencyCode": "HHS"
+        },
+        "agencyContactPhone": "301-402-2541",
+        "agencyContactName": "National Institutes of Health",
+        "agencyContactDesc": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD) Population Dynamics Branch (PDB)\nnichd_pdb_nofos@mail.nih.gov",
+        "agencyContactEmail": "nichd_pdb_nofos@mail.nih.gov",
+        "agencyContactEmailDesc": "nichd_pdb_nofos@mail.nih.gov",
+        "synopsisDesc": "<p>The purpose of this Notice of Funding Opportunity (NOFO) is to support a repository for datasets produced through support from the Population Dynamics Branch (PDB) and, as resources allow, other &nbsp;NICHD extramural components. This repository will provide archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and it will offer data archiving and&nbsp;dissemination services to facilitate best practices in data management and sharing (DMS) as well as compliance with NIH DMS policies.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics.&nbsp;</p>",
+        "responseDate": "Jun 01, 2027 12:00:00 AM EDT",
+        "postingDate": "Dec 11, 2026 12:00:00 AM EST",
+        "archiveDate": "Aug 01, 2027 12:00:00 AM EDT",
+        "costSharing": false,
+        "numberOfAwards": "1",
+        "estimatedFunding": "600000",
+        "estimatedFundingFormatted": "600,000",
+        "awardCeiling": "none",
+        "awardFloor": "none",
+        "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations.",
+        "createTimeStamp": "Dec 11, 2026 11:59:47 AM EST",
+        "createdDate": "Dec 11, 2026 11:59:38 AM EST",
+        "lastUpdatedDate": "Dec 11, 2026 11:59:38 AM EST",
+        "applicantTypes": [
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          }
+        ],
+        "fundingInstruments": [
+          {
+            "id": "G",
+            "description": "Grant"
+          }
+        ],
+        "fundingActivityCategories": [
+          {
+            "id": "HL",
+            "description": "Health"
+          }
+        ],
+        "responseDateStr": "2027-06-01-00-00-00",
+        "postingDateStr": "2026-12-11-00-00-00",
+        "archiveDateStr": "2027-08-01-00-00-00",
+        "createTimeStampStr": "2026-12-11-11-59-47"
       },
       "agencyDetails": {
         "code": "NIH",
@@ -490263,8 +490384,9 @@
       },
       "forecast": {
         "opportunityId": 360582,
-        "version": 1,
+        "version": 5,
         "postingDate": "Sep 15, 2025 12:00:00 AM EDT",
+        "archiveDate": "Dec 10, 2026 12:00:00 AM EST",
         "forecastDesc": "<p>This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.</p>",
         "costSharing": false,
         "numberOfAwards": "1",
@@ -490282,9 +490404,10 @@
         "estAwardDate": "Apr 01, 2027 12:00:00 AM EDT",
         "estProjectStartDate": "Apr 01, 2027 12:00:00 AM EDT",
         "fiscalYear": 2027,
-        "createTimeStamp": "Sep 15, 2025 06:21:37 AM EDT",
+        "modComments": "Updated Archive Date",
+        "createTimeStamp": "Dec 11, 2026 11:59:47 AM EST",
         "createdDate": "Sep 15, 2025 06:21:37 AM EDT",
-        "lastUpdatedDate": "Sep 15, 2025 06:21:37 AM EDT",
+        "lastUpdatedDate": "Dec 11, 2026 11:59:47 AM EST",
         "agencyDetails": {
           "code": "NIH",
           "seed": "HHS-NIH11",
@@ -490297,42 +490420,6 @@
         "awardFloorFormatted": "600,000",
         "applicantTypes": [
           {
-            "id": "00",
-            "description": "State governments"
-          },
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "02",
-            "description": "City or township governments"
-          },
-          {
-            "id": "25",
-            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-          },
-          {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "22",
-            "description": "For profit organizations other than small businesses"
-          },
-          {
-            "id": "20",
-            "description": "Private institutions of higher education"
-          },
-          {
             "id": "23",
             "description": "Small businesses"
           },
@@ -490341,20 +490428,56 @@
             "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
-            "id": "01",
-            "description": "County governments"
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
           },
           {
             "id": "08",
             "description": "Public housing authorities/Indian housing authorities"
           },
           {
-            "id": "04",
-            "description": "Special district governments"
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
           },
           {
             "id": "07",
             "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
           }
         ],
         "fundingInstruments": [
@@ -490370,38 +490493,735 @@
           }
         ],
         "postingDateStr": "2025-09-15-00-00-00",
+        "archiveDateStr": "2026-12-10-00-00-00",
         "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
         "estApplicationResponseDateStr": "2026-07-22-00-00-00",
         "estAwardDateStr": "2027-04-01-00-00-00",
         "estProjectStartDateStr": "2027-04-01-00-00-00",
-        "createTimeStampStr": "2025-09-15-06-21-37"
+        "createTimeStampStr": "2026-12-11-11-59-47"
       },
-      "synopsisAttachmentFolders": [],
+      "synopsisAttachmentFolders": [
+        {
+          "id": 81742,
+          "opportunityId": 360582,
+          "folderType": "Full Announcement",
+          "folderName": "Full Announcement",
+          "zipLobSize": 29219,
+          "createdDate": "Dec 11, 2026 11:59:47 AM EST",
+          "lastUpdatedDate": "Dec 11, 2026 11:59:47 AM EST",
+          "synopsisAttachments": [
+            {
+              "id": 355870,
+              "opportunityId": 360582,
+              "mimeType": "text/html;charset=UTF-8",
+              "fileName": "RFA-HD-28-007-Full-Announcement.html",
+              "fileDescription": "RFA-HD-28-007-Full-Announcement.html",
+              "fileLobSize": 133961,
+              "createdDate": "Dec 11, 2026 11:59:47 AM EST",
+              "synopsisAttFolderId": 81742
+            }
+          ]
+        }
+      ],
       "synopsisDocumentURLs": [],
       "synAttChangeComments": [],
       "cfdas": [
         {
-          "id": 431090,
+          "id": 436576,
           "opportunityId": 360582,
-          "cfdaNumber": "93.865",
-          "programTitle": "Child Health and Human Development Extramural Research"
+          "cfdaNumber": "93.HDT",
+          "programTitle": "Child Health and Human Development Other Research"
         }
       ],
-      "opportunityHistoryDetails": [],
-      "opportunityPkgs": [],
+      "opportunityHistoryDetails": [
+        {
+          "oppHistId": {
+            "opportunityId": 360582,
+            "revision": 0
+          },
+          "opportunityId": 360582,
+          "revision": 0,
+          "opportunityNumber": "RFA-HD-27-005",
+          "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "85078824959489933389587371192040018034",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 360582,
+              "revision": 0
+            },
+            "opportunityId": 360582,
+            "revision": 0,
+            "version": 1,
+            "postingDate": "Sep 15, 2025 12:00:00 AM EDT",
+            "forecastDesc": "<p>This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.</p>",
+            "costSharing": false,
+            "numberOfAwards": "1",
+            "estimatedFunding": "600000",
+            "awardCeiling": "600000",
+            "awardFloor": "600000",
+            "agencyContactName": "Randolph Capps",
+            "agencyContactPhone": "2406199856",
+            "agencyContactEmail": "Randy.Capps@NIH.gov",
+            "agencyContactEmailDesc": "Randy.Capps@NIH.gov",
+            "agencyCode": "HHS-NIH11",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Mar 20, 2026 12:00:00 AM EDT",
+            "estApplicationResponseDate": "Jul 22, 2026 12:00:00 AM EDT",
+            "estAwardDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "estProjectStartDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "fiscalYear": 2027,
+            "createTimeStamp": "Sep 15, 2025 06:21:37 AM EDT",
+            "actionType": "U",
+            "actionDate": "Dec 11, 2026 11:56:56 AM EST",
+            "createdDate": "Sep 15, 2025 06:21:37 AM EDT",
+            "lastUpdatedDate": "Sep 15, 2025 06:21:37 AM EDT",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "estimatedFundingFormatted": "600,000",
+            "awardCeilingFormatted": "600,000",
+            "awardFloorFormatted": "600,000",
+            "applicantTypes": [
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "G",
+                "description": "Grant"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2025-09-15-00-00-00",
+            "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
+            "estApplicationResponseDateStr": "2026-07-22-00-00-00",
+            "estAwardDateStr": "2027-04-01-00-00-00",
+            "estProjectStartDateStr": "2027-04-01-00-00-00",
+            "createTimeStampStr": "2025-09-15-06-21-37"
+          },
+          "cfdas": [
+            {
+              "id": 431090,
+              "opportunityId": 360582,
+              "revision": 2,
+              "cfdaNumber": "93.865",
+              "programTitle": "Child Health and Human Development Extramural Research"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": []
+        },
+        {
+          "oppHistId": {
+            "opportunityId": 360582,
+            "revision": 1
+          },
+          "opportunityId": 360582,
+          "revision": 1,
+          "opportunityNumber": "RFA-HD-27-005",
+          "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "chelsey.hughes",
+          "listed": "L",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "modifiedComments": "NOFO FON updated",
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 360582,
+              "revision": 1
+            },
+            "opportunityId": 360582,
+            "revision": 1,
+            "version": 2,
+            "postingDate": "Sep 15, 2025 12:00:00 AM EDT",
+            "forecastDesc": "<p>This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.</p>",
+            "costSharing": false,
+            "numberOfAwards": "1",
+            "estimatedFunding": "600000",
+            "awardCeiling": "600000",
+            "awardFloor": "600000",
+            "agencyContactName": "Randolph Capps",
+            "agencyContactPhone": "2406199856",
+            "agencyContactEmail": "Randy.Capps@NIH.gov",
+            "agencyContactEmailDesc": "Randy.Capps@NIH.gov",
+            "agencyCode": "HHS-NIH11",
+            "sendEmail": "N",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Mar 20, 2026 12:00:00 AM EDT",
+            "estApplicationResponseDate": "Jul 22, 2026 12:00:00 AM EDT",
+            "estAwardDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "estProjectStartDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "fiscalYear": 2027,
+            "modComments": "NOFO FON updated",
+            "createTimeStamp": "Dec 11, 2026 11:56:56 AM EST",
+            "actionType": "U",
+            "actionDate": "Dec 11, 2026 11:58:59 AM EST",
+            "createdDate": "Sep 15, 2025 06:21:37 AM EDT",
+            "lastUpdatedDate": "Dec 11, 2026 11:56:56 AM EST",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "estimatedFundingFormatted": "600,000",
+            "awardCeilingFormatted": "600,000",
+            "awardFloorFormatted": "600,000",
+            "applicantTypes": [
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "G",
+                "description": "Grant"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2025-09-15-00-00-00",
+            "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
+            "estApplicationResponseDateStr": "2026-07-22-00-00-00",
+            "estAwardDateStr": "2027-04-01-00-00-00",
+            "estProjectStartDateStr": "2027-04-01-00-00-00",
+            "createTimeStampStr": "2026-12-11-11-56-56"
+          },
+          "cfdas": [
+            {
+              "id": 431090,
+              "opportunityId": 360582,
+              "revision": 2,
+              "cfdaNumber": "93.865",
+              "programTitle": "Child Health and Human Development Extramural Research"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": [
+            "revision",
+            "version",
+            "opportunityTitle",
+            "sendEmail",
+            "modComments",
+            "createTimeStamp"
+          ]
+        },
+        {
+          "oppHistId": {
+            "opportunityId": 360582,
+            "revision": 2
+          },
+          "opportunityId": 360582,
+          "revision": 2,
+          "opportunityNumber": "RFA-HD-28-007",
+          "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "chelsey.hughes",
+          "listed": "L",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "modifiedComments": "NOFO FON updated",
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 360582,
+              "revision": 2
+            },
+            "opportunityId": 360582,
+            "revision": 2,
+            "version": 3,
+            "postingDate": "Sep 15, 2025 12:00:00 AM EDT",
+            "forecastDesc": "<p>This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.</p>",
+            "costSharing": false,
+            "numberOfAwards": "1",
+            "estimatedFunding": "600000",
+            "awardCeiling": "600000",
+            "awardFloor": "600000",
+            "agencyContactName": "Randolph Capps",
+            "agencyContactPhone": "2406199856",
+            "agencyContactEmail": "Randy.Capps@NIH.gov",
+            "agencyContactEmailDesc": "Randy.Capps@NIH.gov",
+            "agencyCode": "HHS-NIH11",
+            "sendEmail": "N",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Mar 20, 2026 12:00:00 AM EDT",
+            "estApplicationResponseDate": "Jul 22, 2026 12:00:00 AM EDT",
+            "estAwardDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "estProjectStartDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "fiscalYear": 2027,
+            "modComments": "NOFO FON updated",
+            "createTimeStamp": "Dec 11, 2026 11:58:59 AM EST",
+            "actionType": "U",
+            "actionDate": "Dec 11, 2026 11:59:38 AM EST",
+            "createdDate": "Sep 15, 2025 06:21:37 AM EDT",
+            "lastUpdatedDate": "Dec 11, 2026 11:58:59 AM EST",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "estimatedFundingFormatted": "600,000",
+            "awardCeilingFormatted": "600,000",
+            "awardFloorFormatted": "600,000",
+            "applicantTypes": [
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "G",
+                "description": "Grant"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2025-09-15-00-00-00",
+            "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
+            "estApplicationResponseDateStr": "2026-07-22-00-00-00",
+            "estAwardDateStr": "2027-04-01-00-00-00",
+            "estProjectStartDateStr": "2027-04-01-00-00-00",
+            "createTimeStampStr": "2026-12-11-11-58-59"
+          },
+          "cfdas": [
+            {
+              "id": 431090,
+              "opportunityId": 360582,
+              "revision": 2,
+              "cfdaNumber": "93.865",
+              "programTitle": "Child Health and Human Development Extramural Research"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": [
+            "revision",
+            "version",
+            "opportunityNumber"
+          ]
+        },
+        {
+          "oppHistId": {
+            "opportunityId": 360582,
+            "revision": 4
+          },
+          "opportunityId": 360582,
+          "revision": 4,
+          "opportunityNumber": "RFA-HD-28-007",
+          "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+          "owningAgencyCode": "HHS-NIH11",
+          "publisherUid": "1643657692",
+          "listed": "L",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "modifiedComments": "NOFO FON updated",
+          "forecast": {
+            "oppHistId": {
+              "opportunityId": 360582,
+              "revision": 4
+            },
+            "opportunityId": 360582,
+            "revision": 4,
+            "version": 4,
+            "postingDate": "Sep 15, 2025 12:00:00 AM EDT",
+            "forecastDesc": "<p>This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy.&nbsp;This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.</p>",
+            "costSharing": false,
+            "numberOfAwards": "1",
+            "estimatedFunding": "600000",
+            "awardCeiling": "600000",
+            "awardFloor": "600000",
+            "agencyContactName": "Randolph Capps",
+            "agencyContactPhone": "2406199856",
+            "agencyContactEmail": "Randy.Capps@NIH.gov",
+            "agencyContactEmailDesc": "Randy.Capps@NIH.gov",
+            "agencyCode": "HHS-NIH11",
+            "applicantEligibilityDesc": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
+            "estSynopsisPostingDate": "Mar 20, 2026 12:00:00 AM EDT",
+            "estApplicationResponseDate": "Jul 22, 2026 12:00:00 AM EDT",
+            "estAwardDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "estProjectStartDate": "Apr 01, 2027 12:00:00 AM EDT",
+            "fiscalYear": 2027,
+            "modComments": "NOFO FON updated",
+            "createTimeStamp": "Dec 11, 2026 11:59:38 AM EST",
+            "actionType": "U",
+            "actionDate": "Dec 11, 2026 11:59:38 AM EST",
+            "createdDate": "Sep 15, 2025 06:21:37 AM EDT",
+            "lastUpdatedDate": "Dec 11, 2026 11:59:38 AM EST",
+            "agencyDetails": {
+              "code": "NIH",
+              "seed": "HHS-NIH11",
+              "agencyName": "National Institutes of Health",
+              "agencyCode": "HHS-NIH11",
+              "topAgencyCode": "HHS"
+            },
+            "estimatedFundingFormatted": "600,000",
+            "awardCeilingFormatted": "600,000",
+            "awardFloorFormatted": "600,000",
+            "applicantTypes": [
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "23",
+                "description": "Small businesses"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "08",
+                "description": "Public housing authorities/Indian housing authorities"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "22",
+                "description": "For profit organizations other than small businesses"
+              },
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "G",
+                "description": "Grant"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "HL",
+                "description": "Health"
+              }
+            ],
+            "postingDateStr": "2025-09-15-00-00-00",
+            "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
+            "estApplicationResponseDateStr": "2026-07-22-00-00-00",
+            "estAwardDateStr": "2027-04-01-00-00-00",
+            "estProjectStartDateStr": "2027-04-01-00-00-00",
+            "createTimeStampStr": "2026-12-11-11-59-38"
+          },
+          "cfdas": [
+            {
+              "id": 436576,
+              "opportunityId": 360582,
+              "revision": 3,
+              "cfdaNumber": "93.HDT",
+              "programTitle": "Child Health and Human Development Other Research"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": [
+            "revision",
+            "version",
+            "cfdas",
+            "sendEmail"
+          ]
+        }
+      ],
+      "opportunityPkgs": [
+        {
+          "id": 294726,
+          "topportunityId": 360582,
+          "familyId": 14,
+          "dialect": "XFDL2.2",
+          "opportunityNumber": "RFA-HD-28-007",
+          "opportunityTitle": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+          "cfdaNumber": "93.HDT",
+          "openingDate": "2027-05-01",
+          "closingDate": "2027-06-01",
+          "owningAgencyCode": "HHS-NIH11",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "topAgencyDetails": {
+            "code": "HHS",
+            "seed": "HHS",
+            "agencyName": "Department of Health and Human Services",
+            "agencyCode": "HHS",
+            "topAgencyCode": "HHS"
+          },
+          "programTitle": "Child Health and Human Development Other Research",
+          "contactInfo": "<p>eRA Service Desk</p><p><a href=\"https://www.era.nih.gov/need-help \">https://www.era.nih.gov/need-help&nbsp;</a></p>",
+          "gracePeriod": 35,
+          "competitionId": "FORMS-I",
+          "competitionTitle": "Use for due date on or after January 25, 2025.",
+          "electronicRequired": "Y",
+          "expectedApplicationCount": 100,
+          "openToApplicantType": 1,
+          "listed": "L",
+          "isMultiProject": "N",
+          "extension": "pdf",
+          "mimetype": "application/pdf",
+          "lastUpdate": "Dec 11, 2026 12:00:12 PM EST",
+          "workspaceCompatibleFlag": "Y",
+          "packageId": "PKG00294726",
+          "openingDateStr": "2027-05-01-00-00-00",
+          "closingDateStr": "2027-06-01-00-00-00"
+        }
+      ],
       "closedOpportunityPkgs": [],
+      "originalDueDate": "Jun 01, 2027 12:00:00 AM EDT",
       "synopsisModifiedFields": [],
-      "forecastModifiedFields": [],
+      "forecastModifiedFields": [
+        "revision",
+        "version",
+        "archiveDate",
+        "modComments"
+      ],
       "errorMessages": [],
       "synPostDateInPast": true,
-      "docType": "forecast",
-      "forecastHistCount": 0,
+      "docType": "synopsis",
+      "forecastHistCount": 4,
       "synopsisHistCount": 0,
       "assistCompatible": false,
       "assistURL": "",
       "relatedOpps": [],
       "draftMode": "N",
-      "ost": "FORECASTED"
+      "ost": "POSTED"
     }
   },
   "360584": {
