@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T15:29:29+00:00",
+  "checked_at": "2026-12-14T18:29:21+00:00",
   "complete": true,
   "records": [
     {
@@ -5720,20 +5720,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.242"
-      ]
-    },
-    {
-      "id": "361439",
-      "number": "PAR-26-149",
-      "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "03/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.397"
       ]
     },
     {
@@ -14420,20 +14406,6 @@
       ]
     },
     {
-      "id": "363159",
-      "number": "HRSA-27-077",
-      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/10/2026",
-      "closeDate": "01/25/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.917"
-      ]
-    },
-    {
       "id": "363693",
       "number": "HRSA-27-037",
       "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
@@ -14602,45 +14574,17 @@
       ]
     },
     {
-      "id": "364172",
-      "number": "FA955027S0001",
-      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-      "agencyCode": "DOD-AFOSR",
-      "agency": "Air Force Office of Scientific Research",
-      "openDate": "10/29/2026",
-      "closeDate": "04/02/2027",
+      "id": "364395",
+      "number": "FOA-ETA-27-12",
+      "title": "Strengthening Community Colleges Training Grants (Round 7)",
+      "agencyCode": "DOL-ETA",
+      "agency": "Employment and Training Administration",
+      "openDate": "12/14/2026",
+      "closeDate": "02/12/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
-        "12.800"
-      ]
-    },
-    {
-      "id": "363409",
-      "number": "HRSA-27-031",
-      "title": "Fetal, Infant, and Child Death Review Program",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
-      "id": "364392",
-      "number": "HRSA-27-032",
-      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.127"
+        "17.280"
       ]
     },
     {
@@ -14672,17 +14616,73 @@
       ]
     },
     {
-      "id": "364395",
-      "number": "FOA-ETA-27-12",
-      "title": "Strengthening Community Colleges Training Grants (Round 7)",
-      "agencyCode": "DOL-ETA",
-      "agency": "Employment and Training Administration",
-      "openDate": "12/14/2026",
-      "closeDate": "02/12/2027",
+      "id": "363409",
+      "number": "HRSA-27-031",
+      "title": "Fetal, Infant, and Child Death Review Program",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "364392",
+      "number": "HRSA-27-032",
+      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.127"
+      ]
+    },
+    {
+      "id": "364172",
+      "number": "FA955027S0001",
+      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
+      "agencyCode": "DOD-AFOSR",
+      "agency": "Air Force Office of Scientific Research",
+      "openDate": "10/29/2026",
+      "closeDate": "04/02/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
-        "17.280"
+        "12.800"
+      ]
+    },
+    {
+      "id": "363159",
+      "number": "HRSA-27-077",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/10/2026",
+      "closeDate": "01/25/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.917"
+      ]
+    },
+    {
+      "id": "361439",
+      "number": "PAR-28-044",
+      "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/14/2026",
+      "closeDate": "09/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.CA2"
       ]
     }
   ]
