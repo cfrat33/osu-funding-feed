@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T12:35:34+00:00",
+  "checked_at": "2026-12-14T15:29:29+00:00",
   "complete": true,
   "records": [
     {
@@ -14669,6 +14669,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.110"
+      ]
+    },
+    {
+      "id": "364395",
+      "number": "FOA-ETA-27-12",
+      "title": "Strengthening Community Colleges Training Grants (Round 7)",
+      "agencyCode": "DOL-ETA",
+      "agency": "Employment and Training Administration",
+      "openDate": "12/14/2026",
+      "closeDate": "02/12/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "17.280"
       ]
     }
   ]
