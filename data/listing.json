@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T18:29:21+00:00",
+  "checked_at": "2026-12-14T21:26:52+00:00",
   "complete": true,
   "records": [
     {
@@ -735,20 +735,6 @@
       ]
     },
     {
-      "id": "358940",
-      "number": "NOT-AA-25-012",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites (U01 Clinical Trials Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/13/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
-      ]
-    },
-    {
       "id": "358931",
       "number": "NOT-HD-25-012",
       "title": "Infrastructure for Population Dynamics Research Program (iPOP)",
@@ -780,34 +766,6 @@
       "id": "358997",
       "number": "NOT-AA-25-006",
       "title": "Forecast to Publish a Funding Opportunity Announcement for the Consortium on the Neurobiology of Adolescent Drinking in Adulthood (NADIA) Administrative Resource (Collaborative U24 - Clinical Trials not allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/22/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
-      ]
-    },
-    {
-      "id": "358942",
-      "number": "NOT-AA-25-014",
-      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis Resource (U24 Clinical Trials Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "05/22/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.273"
-      ]
-    },
-    {
-      "id": "358941",
-      "number": "NOT-AA-25-013",
-      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
       "agencyCode": "HHS-NIH11",
       "agency": "National Institutes of Health",
       "openDate": "05/22/2025",
@@ -11833,20 +11791,6 @@
       ]
     },
     {
-      "id": "364165",
-      "number": "FA955027S0002",
-      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
-      "agencyCode": "DOD-AFOSR",
-      "agency": "Air Force Office of Scientific Research",
-      "openDate": "10/28/2026",
-      "closeDate": "02/19/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "12.800"
-      ]
-    },
-    {
       "id": "364174",
       "number": "DE-FOA-0003641",
       "title": "Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)",
@@ -14406,6 +14350,20 @@
       ]
     },
     {
+      "id": "364172",
+      "number": "FA955027S0001",
+      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
+      "agencyCode": "DOD-AFOSR",
+      "agency": "Air Force Office of Scientific Research",
+      "openDate": "10/29/2026",
+      "closeDate": "04/02/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.800"
+      ]
+    },
+    {
       "id": "363693",
       "number": "HRSA-27-037",
       "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
@@ -14434,20 +14392,6 @@
       ]
     },
     {
-      "id": "364390",
-      "number": "HRSA-27-086",
-      "title": "Pediatric Pulmonary Centers (PPC) Program",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
       "id": "363523",
       "number": "HRSA-27-023",
       "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
@@ -14459,20 +14403,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.870"
-      ]
-    },
-    {
-      "id": "364391",
-      "number": "HRSA-27-024",
-      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.877"
       ]
     },
     {
@@ -14518,6 +14448,20 @@
       ]
     },
     {
+      "id": "363159",
+      "number": "HRSA-27-077",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/10/2026",
+      "closeDate": "01/25/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.917"
+      ]
+    },
+    {
       "id": "361284",
       "number": "RFA-LM-28-002",
       "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
@@ -14557,20 +14501,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.HDT"
-      ]
-    },
-    {
-      "id": "364385",
-      "number": "HRSA-27-035",
-      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.877"
       ]
     },
     {
@@ -14644,34 +14574,6 @@
       ]
     },
     {
-      "id": "364172",
-      "number": "FA955027S0001",
-      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-      "agencyCode": "DOD-AFOSR",
-      "agency": "Air Force Office of Scientific Research",
-      "openDate": "10/29/2026",
-      "closeDate": "04/02/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "12.800"
-      ]
-    },
-    {
-      "id": "363159",
-      "number": "HRSA-27-077",
-      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "12/10/2026",
-      "closeDate": "01/25/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.917"
-      ]
-    },
-    {
       "id": "361439",
       "number": "PAR-28-044",
       "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
@@ -14683,6 +14585,20 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.CA2"
+      ]
+    },
+    {
+      "id": "364165",
+      "number": "FA955027S0002",
+      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
+      "agencyCode": "DOD-AFOSR",
+      "agency": "Air Force Office of Scientific Research",
+      "openDate": "10/28/2026",
+      "closeDate": "02/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.800"
       ]
     }
   ]
