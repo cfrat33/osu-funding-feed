@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T18:33:35+00:00",
+  "checked_at": "2026-12-15T21:25:48+00:00",
   "complete": true,
   "records": [
     {
@@ -5439,20 +5439,6 @@
       "cfdaList": [
         "93.350",
         "93.865"
-      ]
-    },
-    {
-      "id": "360645",
-      "number": "RFA-AT-26-001",
-      "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/23/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.213"
       ]
     },
     {
@@ -11896,20 +11882,6 @@
       ]
     },
     {
-      "id": "363417",
-      "number": "RFA-OH-27-054",
-      "title": "World Trade Center Youth Research Coordinating Center (U54)",
-      "agencyCode": "HHS-CDC-HHSCDCERA",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.262"
-      ]
-    },
-    {
       "id": "364269",
       "number": "RFA-HG-28-008",
       "title": "Educational Hub for Expanding the Computational Genomics and Data Science Workforce (U24 Clinical Trials Not Allowed)",
@@ -14490,6 +14462,20 @@
       ]
     },
     {
+      "id": "364407",
+      "number": "FA955027S003",
+      "title": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)",
+      "agencyCode": "DOD-AFOSR",
+      "agency": "Air Force Office of Scientific Research",
+      "openDate": "12/15/2026",
+      "closeDate": "04/02/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.800"
+      ]
+    },
+    {
       "id": "364395",
       "number": "FOA-ETA-27-12",
       "title": "Strengthening Community Colleges Training Grants (Round 7)",
@@ -14548,20 +14534,6 @@
       ]
     },
     {
-      "id": "364407",
-      "number": "FA955027S003",
-      "title": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)",
-      "agencyCode": "DOD-AFOSR",
-      "agency": "Air Force Office of Scientific Research",
-      "openDate": "12/15/2026",
-      "closeDate": "04/02/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "12.800"
-      ]
-    },
-    {
       "id": "364410",
       "number": "DE-FOA-0003656",
       "title": "Nuclear Reactor Safety Training and Workforce Development Program",
@@ -14573,6 +14545,49 @@
       "docType": "synopsis",
       "cfdaList": [
         "81.121"
+      ]
+    },
+    {
+      "id": "360645",
+      "number": "RFA-AT-28-001",
+      "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/15/2026",
+      "closeDate": "06/01/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.474",
+        "93.AG3"
+      ]
+    },
+    {
+      "id": "364411",
+      "number": "FOA-ETA-27-10",
+      "title": "Pay-for-Performance Incentive Payments Program Round 2",
+      "agencyCode": "DOL-ETA",
+      "agency": "Employment and Training Administration",
+      "openDate": "12/15/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "17.285"
+      ]
+    },
+    {
+      "id": "363417",
+      "number": "RFA-OH-27-054",
+      "title": "9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)",
+      "agencyCode": "HHS-CDC-HHSCDCERA",
+      "agency": "Centers for Disease Control and Prevention - ERA",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.262"
       ]
     }
   ]
