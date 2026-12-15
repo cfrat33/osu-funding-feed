@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T21:26:52+00:00",
+  "checked_at": "2026-12-15T00:51:22+00:00",
   "complete": true,
   "records": [
     {
@@ -14504,20 +14504,6 @@
       ]
     },
     {
-      "id": "364395",
-      "number": "FOA-ETA-27-12",
-      "title": "Strengthening Community Colleges Training Grants (Round 7)",
-      "agencyCode": "DOL-ETA",
-      "agency": "Employment and Training Administration",
-      "openDate": "12/14/2026",
-      "closeDate": "02/12/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "17.280"
-      ]
-    },
-    {
       "id": "363533",
       "number": "HRSA-27-033",
       "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
@@ -14599,6 +14585,20 @@
       "docType": "synopsis",
       "cfdaList": [
         "12.800"
+      ]
+    },
+    {
+      "id": "364395",
+      "number": "FOA-ETA-27-12",
+      "title": "Strengthening Community Colleges Training Grants (Round 7)",
+      "agencyCode": "DOL-ETA",
+      "agency": "Employment and Training Administration",
+      "openDate": "12/14/2026",
+      "closeDate": "02/12/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "17.280"
       ]
     }
   ]
