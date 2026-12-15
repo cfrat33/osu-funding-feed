@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T12:34:35+00:00",
+  "checked_at": "2026-12-15T15:27:57+00:00",
   "complete": true,
   "records": [
     {
@@ -5339,20 +5339,6 @@
       ]
     },
     {
-      "id": "360642",
-      "number": "PAR-26-036",
-      "title": "Centers of Excellence in Genomic Science (CEGS)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/23/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.172"
-      ]
-    },
-    {
       "id": "360643",
       "number": "RFA-HD-27-001",
       "title": "Autism Centers of Excellence R01",
@@ -6842,20 +6828,6 @@
       ]
     },
     {
-      "id": "362722",
-      "number": "PAR-27-105",
-      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/09/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.286"
-      ]
-    },
-    {
       "id": "360446",
       "number": "PAR-27-024",
       "title": "Biomedical Technology Optimization and Dissemination Center (BTOD) (RM1 - Clinical Trial Not Allowed)",
@@ -8251,20 +8223,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.853"
-      ]
-    },
-    {
-      "id": "363917",
-      "number": "CDC-RFA-EH-27-0074",
-      "title": "State Biomonitoring Cooperative Agreement",
-      "agencyCode": "HHS-CDC-NCEH",
-      "agency": "Centers for Disease Control - NCEH",
-      "openDate": "09/22/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.070"
       ]
     },
     {
@@ -14182,104 +14140,6 @@
       ]
     },
     {
-      "id": "361282",
-      "number": "RFA-LM-28-003",
-      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/11/2026",
-      "closeDate": "02/19/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.LM2"
-      ]
-    },
-    {
-      "id": "363398",
-      "number": "CDC-RFA-CE-27-0039",
-      "title": "Core State Injury Prevention Program (Core SIPP)",
-      "agencyCode": "HHS-CDC-NCIPC",
-      "agency": "Centers for Disease Control - NCIPC",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.136"
-      ]
-    },
-    {
-      "id": "364367",
-      "number": "RFA-AG-28-005",
-      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.AG3"
-      ]
-    },
-    {
-      "id": "364366",
-      "number": "RFA-AG-28-004",
-      "title": "Consortium for Advancing Healthy Aging Interventions",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.AGR"
-      ]
-    },
-    {
-      "id": "364371",
-      "number": "RFA-CA-28-007",
-      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.CA2"
-      ]
-    },
-    {
-      "id": "364369",
-      "number": "RFA-CA-28-008",
-      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.CA1"
-      ]
-    },
-    {
-      "id": "361281",
-      "number": "RFA-LM-28-004",
-      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/11/2026",
-      "closeDate": "02/19/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.LM2"
-      ]
-    },
-    {
       "id": "364172",
       "number": "FA955027S0001",
       "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
@@ -14434,6 +14294,104 @@
       ]
     },
     {
+      "id": "361282",
+      "number": "RFA-LM-28-003",
+      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/11/2026",
+      "closeDate": "02/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.LM2"
+      ]
+    },
+    {
+      "id": "363398",
+      "number": "CDC-RFA-CE-27-0039",
+      "title": "Core State Injury Prevention Program (Core SIPP)",
+      "agencyCode": "HHS-CDC-NCIPC",
+      "agency": "Centers for Disease Control - NCIPC",
+      "openDate": "07/30/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.136"
+      ]
+    },
+    {
+      "id": "364367",
+      "number": "RFA-AG-28-005",
+      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.AG3"
+      ]
+    },
+    {
+      "id": "364366",
+      "number": "RFA-AG-28-004",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.AGR"
+      ]
+    },
+    {
+      "id": "364371",
+      "number": "RFA-CA-28-007",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.CA2"
+      ]
+    },
+    {
+      "id": "364369",
+      "number": "RFA-CA-28-008",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.CA1"
+      ]
+    },
+    {
+      "id": "361281",
+      "number": "RFA-LM-28-004",
+      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/11/2026",
+      "closeDate": "02/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.LM2"
+      ]
+    },
+    {
       "id": "363533",
       "number": "HRSA-27-033",
       "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
@@ -14490,6 +14448,20 @@
       ]
     },
     {
+      "id": "364165",
+      "number": "FA955027S0002",
+      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
+      "agencyCode": "DOD-AFOSR",
+      "agency": "Air Force Office of Scientific Research",
+      "openDate": "10/28/2026",
+      "closeDate": "02/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.800"
+      ]
+    },
+    {
       "id": "361439",
       "number": "PAR-28-044",
       "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
@@ -14504,13 +14476,27 @@
       ]
     },
     {
-      "id": "364165",
-      "number": "FA955027S0002",
-      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
+      "id": "364408",
+      "number": "DE-FOA-0003669",
+      "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)",
+      "agencyCode": "DOE-ARPAE",
+      "agency": "Advanced Research Projects Agency Energy ",
+      "openDate": "12/15/2026",
+      "closeDate": "01/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.135"
+      ]
+    },
+    {
+      "id": "364407",
+      "number": "FA955027S003",
+      "title": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)",
       "agencyCode": "DOD-AFOSR",
       "agency": "Air Force Office of Scientific Research",
-      "openDate": "10/28/2026",
-      "closeDate": "02/19/2027",
+      "openDate": "12/15/2026",
+      "closeDate": "04/02/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
@@ -14529,6 +14515,50 @@
       "docType": "synopsis",
       "cfdaList": [
         "17.280"
+      ]
+    },
+    {
+      "id": "363917",
+      "number": "CDC-RFA-EH-27-0074",
+      "title": "State Biomonitoring Cooperative Agreement",
+      "agencyCode": "HHS-CDC-NCEH",
+      "agency": "Centers for Disease Control - NCEH",
+      "openDate": "09/22/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.070"
+      ]
+    },
+    {
+      "id": "362722",
+      "number": "PAR-28-096",
+      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "06/09/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.286"
+      ]
+    },
+    {
+      "id": "360642",
+      "number": "PAR-28-064",
+      "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/15/2026",
+      "closeDate": "06/27/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.HG1",
+        "93.24R",
+        "93.HDR"
       ]
     }
   ]
