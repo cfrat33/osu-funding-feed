@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T03:31:19+00:00",
+  "checked_at": "2026-12-15T06:41:50+00:00",
   "complete": true,
   "records": [
     {
@@ -11314,62 +11314,6 @@
       ]
     },
     {
-      "id": "359170",
-      "number": "RFA-HG-27-010",
-      "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.172"
-      ]
-    },
-    {
-      "id": "358854",
-      "number": "RFA-HG-27-007",
-      "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.172"
-      ]
-    },
-    {
-      "id": "359277",
-      "number": "RFA-HG-27-009",
-      "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.172"
-      ]
-    },
-    {
-      "id": "358855",
-      "number": "RFA-HG-27-008",
-      "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.172"
-      ]
-    },
-    {
       "id": "364030",
       "number": "20270113-PJ",
       "title": "National Digital Newspaper Program",
@@ -11991,20 +11935,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.HG3"
-      ]
-    },
-    {
-      "id": "364253",
-      "number": "NEAPS2604",
-      "title": "US-Greece &amp; US-UK Artist Exchange, FY 2027",
-      "agencyCode": "NEA",
-      "agency": "National Endowment for the Arts",
-      "openDate": "11/12/2026",
-      "closeDate": "12/14/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.024"
       ]
     },
     {
