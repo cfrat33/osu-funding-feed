@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:26:05+00:00",
+  "checked_at": "2026-12-16T15:21:36+00:00",
   "complete": true,
   "records": [
     {
@@ -7817,20 +7817,6 @@
       ]
     },
     {
-      "id": "361526",
-      "number": "DE-FOA-0003612",
-      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
-      "agencyCode": "PAMS-SC",
-      "agency": "Office of Science",
-      "openDate": "03/17/2026",
-      "closeDate": "12/17/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "81.049"
-      ]
-    },
-    {
       "id": "363826",
       "number": "RFA-MD-28-001",
       "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
@@ -14560,6 +14546,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.262"
+      ]
+    },
+    {
+      "id": "361526",
+      "number": "DE-FOA-0003612",
+      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
+      "agencyCode": "PAMS-SC",
+      "agency": "Office of Science",
+      "openDate": "03/17/2026",
+      "closeDate": "09/30/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.049"
       ]
     }
   ]
