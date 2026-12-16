@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T03:26:17+00:00",
+  "checked_at": "2026-12-16T06:30:06+00:00",
   "complete": true,
   "records": [
     {
@@ -5213,20 +5213,6 @@
       ]
     },
     {
-      "id": "302271",
-      "number": "PD-18-1269",
-      "title": "Statistics",
-      "agencyCode": "NSF",
-      "agency": "U.S. National Science Foundation",
-      "openDate": "03/29/2018",
-      "closeDate": "12/15/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "47.049"
-      ]
-    },
-    {
       "id": "360918",
       "number": "PAR-25-444",
       "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
@@ -7352,20 +7338,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.530"
-      ]
-    },
-    {
-      "id": "361480",
-      "number": "20260511-PCS",
-      "title": "Collections Stewardship",
-      "agencyCode": "NEH",
-      "agency": "National Endowment for the Humanities",
-      "openDate": "03/11/2026",
-      "closeDate": "12/15/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.037"
       ]
     },
     {
