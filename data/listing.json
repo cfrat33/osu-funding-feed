@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T15:21:36+00:00",
+  "checked_at": "2026-12-16T18:23:18+00:00",
   "complete": true,
   "records": [
     {
@@ -14560,6 +14560,34 @@
       "docType": "synopsis",
       "cfdaList": [
         "81.049"
+      ]
+    },
+    {
+      "id": "364424",
+      "number": "NOAA-SEC-OED-2027-35058",
+      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+      "agencyCode": "DOC-DOCNOAAERA",
+      "agency": "DOC NOAA - ERA Production",
+      "openDate": "12/16/2026",
+      "closeDate": "03/01/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "11.008"
+      ]
+    },
+    {
+      "id": "364426",
+      "number": "ED-GRANT-27-014",
+      "title": "Upward Bound Program (UB)",
+      "agencyCode": "DOL-OPE",
+      "agency": "Office of Postsecondary Education ",
+      "openDate": "12/16/2026",
+      "closeDate": "02/01/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "84.047"
       ]
     }
   ]
