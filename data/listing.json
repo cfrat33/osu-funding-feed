@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T12:27:33+00:00",
+  "checked_at": "2026-12-17T15:23:30+00:00",
   "complete": true,
   "records": [
     {
@@ -11652,20 +11652,6 @@
       ]
     },
     {
-      "id": "363993",
-      "number": "DE-FOA-0003665",
-      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
-      "agencyCode": "PAMS-SC",
-      "agency": "Office of Science",
-      "openDate": "09/30/2026",
-      "closeDate": "09/30/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "81.049"
-      ]
-    },
-    {
       "id": "363985",
       "number": "P26AS00055",
       "title": "National Parks Business Plan Internship",
@@ -14569,6 +14555,20 @@
       "agencyCode": "PAMS-SC",
       "agency": "Office of Science",
       "openDate": "03/17/2026",
+      "closeDate": "09/30/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.049"
+      ]
+    },
+    {
+      "id": "363993",
+      "number": "DE-FOA-0003665",
+      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+      "agencyCode": "PAMS-SC",
+      "agency": "Office of Science",
+      "openDate": "09/30/2026",
       "closeDate": "09/30/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
