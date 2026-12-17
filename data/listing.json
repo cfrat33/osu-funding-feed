@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T03:23:53+00:00",
+  "checked_at": "2026-12-17T06:33:00+00:00",
   "complete": true,
   "records": [
     {
@@ -8997,20 +8997,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "93.173"
-      ]
-    },
-    {
-      "id": "364098",
-      "number": "20261209-GE-GI-BP-BR-GGX",
-      "title": "Public Humanities Projects",
-      "agencyCode": "NEH",
-      "agency": "National Endowment for the Humanities",
-      "openDate": "10/16/2026",
-      "closeDate": "12/16/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "45.041"
       ]
     },
     {
