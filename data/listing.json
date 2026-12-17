@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T18:23:15+00:00",
+  "checked_at": "2026-12-17T21:22:50+00:00",
   "complete": true,
   "records": [
     {
@@ -14602,6 +14602,30 @@
       "docType": "synopsis",
       "cfdaList": [
         "12.300"
+      ]
+    },
+    {
+      "id": "364440",
+      "number": "PD-25-345Y",
+      "title": "Fire Science Innovations through Research and Education (FIRE)",
+      "agencyCode": "NSF",
+      "agency": "U.S. National Science Foundation",
+      "openDate": "12/17/2026",
+      "closeDate": "",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "47.075",
+        "47.070",
+        "47.079",
+        "47.076",
+        "47.078",
+        "47.084",
+        "47.041",
+        "47.083",
+        "47.049",
+        "47.050",
+        "47.074"
       ]
     }
   ]
