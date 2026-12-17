@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:23:30+00:00",
+  "checked_at": "2026-12-17T18:23:15+00:00",
   "complete": true,
   "records": [
     {
@@ -7523,20 +7523,6 @@
       ]
     },
     {
-      "id": "363532",
-      "number": "HRSA-27-027",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.688"
-      ]
-    },
-    {
       "id": "363512",
       "number": "HRSA-27-021",
       "title": "Infant-Toddler Court Program&ndash;State Awards",
@@ -7814,20 +7800,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.350"
-      ]
-    },
-    {
-      "id": "363826",
-      "number": "RFA-MD-28-001",
-      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "09/08/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.307"
       ]
     },
     {
@@ -14070,20 +14042,6 @@
       ]
     },
     {
-      "id": "363523",
-      "number": "HRSA-27-023",
-      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/10/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.870"
-      ]
-    },
-    {
       "id": "363694",
       "number": "HRSA-27-050",
       "title": "Children and Youth with Special Health Care Needs Research Network",
@@ -14280,20 +14238,6 @@
       ]
     },
     {
-      "id": "363533",
-      "number": "HRSA-27-033",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.110"
-      ]
-    },
-    {
       "id": "363410",
       "number": "HRSA-27-034",
       "title": "Leadership Education in Adolescent Health (LEAH)",
@@ -14420,6 +14364,104 @@
       ]
     },
     {
+      "id": "363993",
+      "number": "DE-FOA-0003665",
+      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+      "agencyCode": "PAMS-SC",
+      "agency": "Office of Science",
+      "openDate": "09/30/2026",
+      "closeDate": "09/30/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.049"
+      ]
+    },
+    {
+      "id": "363533",
+      "number": "HRSA-27-033",
+      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/17/2026",
+      "closeDate": "02/15/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.110"
+      ]
+    },
+    {
+      "id": "363826",
+      "number": "RFA-MD-28-001",
+      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/17/2026",
+      "closeDate": "05/28/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.2RE"
+      ]
+    },
+    {
+      "id": "362722",
+      "number": "PAR-28-096",
+      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "12/15/2026",
+      "closeDate": "09/25/2029",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.EB5"
+      ]
+    },
+    {
+      "id": "364410",
+      "number": "DE-FOA-0003656",
+      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
+      "agencyCode": "DOE-ID",
+      "agency": "Idaho Field Office",
+      "openDate": "12/15/2026",
+      "closeDate": "03/31/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "81.121"
+      ]
+    },
+    {
+      "id": "363532",
+      "number": "HRSA-27-027",
+      "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/17/2026",
+      "closeDate": "01/26/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.688"
+      ]
+    },
+    {
+      "id": "363523",
+      "number": "HRSA-27-023",
+      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "12/17/2026",
+      "closeDate": "02/16/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.870"
+      ]
+    },
+    {
       "id": "360642",
       "number": "PAR-28-064",
       "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
@@ -14521,34 +14563,6 @@
       ]
     },
     {
-      "id": "362722",
-      "number": "PAR-28-096",
-      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "12/15/2026",
-      "closeDate": "09/25/2029",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.EB5"
-      ]
-    },
-    {
-      "id": "364410",
-      "number": "DE-FOA-0003656",
-      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
-      "agencyCode": "DOE-ID",
-      "agency": "Idaho Field Office",
-      "openDate": "12/15/2026",
-      "closeDate": "03/31/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "81.121"
-      ]
-    },
-    {
       "id": "361526",
       "number": "DE-FOA-0003612",
       "title": "The Genesis Mission:  Transforming Science and Energy with AI",
@@ -14563,17 +14577,31 @@
       ]
     },
     {
-      "id": "363993",
-      "number": "DE-FOA-0003665",
-      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
-      "agencyCode": "PAMS-SC",
-      "agency": "Office of Science",
-      "openDate": "09/30/2026",
-      "closeDate": "09/30/2027",
+      "id": "364433",
+      "number": "RFA-FD-27-005",
+      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
+      "agencyCode": "HHS-FDA",
+      "agency": "Food and Drug Administration",
+      "openDate": "12/17/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.103"
+      ]
+    },
+    {
+      "id": "364422",
+      "number": "N00178-27-0001",
+      "title": "NSWCDD NEEC NOFO N00178-27-0001",
+      "agencyCode": "DOD-ONR-SEA-N00178",
+      "agency": "NSWC Dahlgren",
+      "openDate": "12/17/2026",
+      "closeDate": "01/30/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
-        "81.049"
+        "12.300"
       ]
     }
   ]
