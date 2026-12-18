@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T12:27:10+00:00",
+  "checked_at": "2026-12-18T15:23:12+00:00",
   "complete": true,
   "records": [
     {
@@ -12061,20 +12061,6 @@
       ]
     },
     {
-      "id": "363392",
-      "number": "HRSA-27-019",
-      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
-      "agencyCode": "HHS-HRSA",
-      "agency": "Health Resources and Services Administration",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.129"
-      ]
-    },
-    {
       "id": "364359",
       "number": "PDR-2700-DC-029S",
       "title": "Advancing Gold Standard Science Notice of Funding Opportunity",
@@ -12215,20 +12201,6 @@
       "cfdaList": [
         "93.KT1",
         "93.KRC"
-      ]
-    },
-    {
-      "id": "363912",
-      "number": "DFOP0017890",
-      "title": "Advancing Global Health",
-      "agencyCode": "DOS-GHSD",
-      "agency": "Bureau of Global Health Security and Diplomacy",
-      "openDate": "09/21/2026",
-      "closeDate": "02/14/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "19.029"
       ]
     },
     {
@@ -13625,34 +13597,6 @@
       ]
     },
     {
-      "id": "363806",
-      "number": "TI-27-001",
-      "title": "Providers Clinical Support System &ndash; Universities",
-      "agencyCode": "HHS-SAMHS-SAMHSA",
-      "agency": "Substance Abuse and Mental Health Services Adminis",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.490"
-      ]
-    },
-    {
-      "id": "363809",
-      "number": "SM-27-001",
-      "title": "GLS Campus Suicide Prevention",
-      "agencyCode": "HHS-SAMHS-SAMHSA",
-      "agency": "Substance Abuse and Mental Health Services Adminis",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.532"
-      ]
-    },
-    {
       "id": "361205",
       "number": "RFA-DA-28-014",
       "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
@@ -14577,20 +14521,6 @@
       ]
     },
     {
-      "id": "364433",
-      "number": "RFA-FD-27-005",
-      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
-      "agencyCode": "HHS-FDA",
-      "agency": "Food and Drug Administration",
-      "openDate": "12/17/2026",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.103"
-      ]
-    },
-    {
       "id": "364422",
       "number": "N00178-27-0001",
       "title": "NSWCDD NEEC NOFO N00178-27-0001",
@@ -14626,6 +14556,90 @@
         "47.049",
         "47.050",
         "47.074"
+      ]
+    },
+    {
+      "id": "364433",
+      "number": "RFA-FD-27-005",
+      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
+      "agencyCode": "HHS-FDA",
+      "agency": "Food and Drug Administration",
+      "openDate": "12/17/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.103"
+      ]
+    },
+    {
+      "id": "363392",
+      "number": "HRSA-27-019",
+      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
+      "agencyCode": "HHS-HRSA",
+      "agency": "Health Resources and Services Administration",
+      "openDate": "07/30/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.129"
+      ]
+    },
+    {
+      "id": "363806",
+      "number": "TI-27-001",
+      "title": "Providers Clinical Support System &ndash; Universities",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.490"
+      ]
+    },
+    {
+      "id": "363809",
+      "number": "SM-27-001",
+      "title": "GLS Campus Suicide Prevention",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.532"
+      ]
+    },
+    {
+      "id": "363912",
+      "number": "DFOP0017890",
+      "title": "Advancing Global Health",
+      "agencyCode": "DOS-GHSD",
+      "agency": "Bureau of Global Health Security and Diplomacy",
+      "openDate": "09/21/2026",
+      "closeDate": "02/14/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "19.029"
+      ]
+    },
+    {
+      "id": "364449",
+      "number": "TI-27-008",
+      "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.490"
       ]
     }
   ]
