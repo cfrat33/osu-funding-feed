@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T15:23:12+00:00",
+  "checked_at": "2026-12-18T18:25:13+00:00",
   "complete": true,
   "records": [
     {
@@ -14573,6 +14573,20 @@
       ]
     },
     {
+      "id": "364449",
+      "number": "TI-27-008",
+      "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.490"
+      ]
+    },
+    {
       "id": "363392",
       "number": "HRSA-27-019",
       "title": "Fiscal Year 2027 Regional Nutrition Hubs",
@@ -14598,6 +14612,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.490"
+      ]
+    },
+    {
+      "id": "364451",
+      "number": "SP-27-002",
+      "title": "Strategic Prevention Framework - Partnerships for Success for Communities/Tribes",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.492"
       ]
     },
     {
@@ -14629,9 +14657,51 @@
       ]
     },
     {
-      "id": "364449",
-      "number": "TI-27-008",
-      "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
+      "id": "364453",
+      "number": "TI-27-009",
+      "title": "Targeted Capacity Expansion &ndash; Treatment and Recovery",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.490"
+      ]
+    },
+    {
+      "id": "364454",
+      "number": "TI-27-010",
+      "title": "Grants to Expand Substance Use Disorder Treatment Capacity in Adult and Family Treatment Drug Courts",
+      "agencyCode": "HHS-SAMHS-SAMHSA",
+      "agency": "Substance Abuse and Mental Health Services Adminis",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.490"
+      ]
+    },
+    {
+      "id": "364455",
+      "number": "NNH26ZTR001N-26ESI-B8",
+      "title": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)",
+      "agencyCode": "NASA-HQ",
+      "agency": "NASA Headquarters",
+      "openDate": "12/18/2026",
+      "closeDate": "01/19/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "43.012"
+      ]
+    },
+    {
+      "id": "364456",
+      "number": "TI-27-012",
+      "title": "Preventing Drug Overdoses: Community Prevention and Response",
       "agencyCode": "HHS-SAMHS-SAMHSA",
       "agency": "Substance Abuse and Mental Health Services Adminis",
       "openDate": "12/18/2026",
