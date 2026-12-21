@@ -113021,11 +113021,11 @@
     }
   },
   "364056": {
-    "checked_at": "2026-11-16T06:52:10+00:00",
-    "listing_signature": "f1eeb36d1f912ef3aa4ef1ab3c975e3e508ded0ea5906e4af71617a236517c65",
+    "checked_at": "2026-12-21T15:22:00+00:00",
+    "listing_signature": "246e705e260c40afbbbb345671cabca0a5e0e6c27c78a3f47ec3b6f6828b36e1",
     "detail": {
       "id": 364056,
-      "revision": 0,
+      "revision": 1,
       "opportunityNumber": "O-OJJDP-2026-172752",
       "opportunityTitle": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
       "owningAgencyCode": "USDOJ-OJP-OJJDP",
@@ -113038,7 +113038,7 @@
       },
       "synopsis": {
         "opportunityId": 364056,
-        "version": 1,
+        "version": 2,
         "agencyCode": "USDOJ-OJP-OJJDP",
         "agencyName": "Office of Juvenile Justice Delinquency Prevention",
         "agencyPhone": "0000000000",
@@ -113063,7 +113063,7 @@
         "agencyContactEmail": "OJP.ResponseCenter@usdoj.gov",
         "agencyContactEmailDesc": "Email",
         "synopsisDesc": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Strategies to Support Children Exposed to Violence. This opportunity will support the implementation of violent crime reduction strategies focused on violent juvenile offenders and improving communities' ability to help children exposed to violence in their homes, schools, and communities. Through this program the incidence and impact of violence will be reduced by strengthening local efforts to address victimization of children exposed to violence and mitigate the risk of adverse long-term effects and negative outcomes associated with children's exposure to violence.",
-        "responseDate": "Nov 16, 2026 12:00:00 AM EST",
+        "responseDate": "Dec 22, 2026 12:00:00 AM EST",
         "fundingDescLinkUrl": "https://www.ojp.gov/funding/docs/ojjdp-2026-172752.pdf",
         "fundingDescLinkDesc": "Full Announcement",
         "postingDate": "Oct 09, 2026 12:00:00 AM EDT",
@@ -113076,14 +113076,12 @@
         "awardFloor": "0",
         "awardFloorFormatted": "0",
         "applicantEligibilityDesc": "Units of local government",
-        "createTimeStamp": "Oct 09, 2026 02:29:42 PM EDT",
+        "sendEmail": "N",
+        "createTimeStamp": "Dec 21, 2026 09:37:30 AM EST",
+        "modComments": "Extending NOFO deadlines for approved technical appeal only.",
         "createdDate": "Oct 09, 2026 02:29:42 PM EDT",
-        "lastUpdatedDate": "Oct 09, 2026 02:29:42 PM EDT",
+        "lastUpdatedDate": "Dec 21, 2026 09:37:30 AM EST",
         "applicantTypes": [
-          {
-            "id": "05",
-            "description": "Independent school districts"
-          },
           {
             "id": "04",
             "description": "Special district governments"
@@ -113101,22 +113099,6 @@
             "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
           },
           {
-            "id": "07",
-            "description": "Native American tribal governments (Federally recognized)"
-          },
-          {
-            "id": "13",
-            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
-            "id": "06",
-            "description": "Public and State controlled institutions of higher education"
-          },
-          {
-            "id": "12",
-            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-          },
-          {
             "id": "25",
             "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
           },
@@ -113127,6 +113109,26 @@
           {
             "id": "01",
             "description": "County governments"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "05",
+            "description": "Independent school districts"
           }
         ],
         "fundingInstruments": [
@@ -113141,9 +113143,9 @@
             "description": "Law, Justice and Legal Services"
           }
         ],
-        "responseDateStr": "2026-11-16-00-00-00",
+        "responseDateStr": "2026-12-22-00-00-00",
         "postingDateStr": "2026-10-09-00-00-00",
-        "createTimeStampStr": "2026-10-09-14-29-42"
+        "createTimeStampStr": "2026-12-21-09-37-30"
       },
       "agencyDetails": {
         "code": "OJJDP",
@@ -113170,7 +113172,143 @@
           "programTitle": "Children Exposed to Violence"
         }
       ],
-      "opportunityHistoryDetails": [],
+      "opportunityHistoryDetails": [
+        {
+          "oppHistId": {
+            "opportunityId": 364056,
+            "revision": 0
+          },
+          "opportunityId": 364056,
+          "revision": 0,
+          "opportunityNumber": "O-OJJDP-2026-172752",
+          "opportunityTitle": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
+          "owningAgencyCode": "USDOJ-OJP-OJJDP",
+          "publisherUid": "ojpuserojjdp",
+          "listed": "L",
+          "opportunityCategory": {
+            "category": "D",
+            "description": "Discretionary"
+          },
+          "synopsis": {
+            "id": {
+              "opportunityId": 364056,
+              "revision": 0
+            },
+            "opportunityId": 364056,
+            "revision": 0,
+            "version": 1,
+            "agencyCode": "USDOJ-OJP-OJJDP",
+            "agencyAddressDesc": "Email",
+            "agencyDetails": {
+              "code": "OJJDP",
+              "seed": "USDOJ-OJP-OJJDP",
+              "agencyName": "Office of Juvenile Justice Delinquency Prevention ",
+              "agencyCode": "USDOJ-OJP-OJJDP",
+              "topAgencyCode": "USDOJ"
+            },
+            "agencyContactPhone": "0000000000",
+            "agencyContactName": "Office of Juvenile Justice Delinquency Prevention",
+            "agencyContactDesc": "Email\nOJP.ResponseCenter@usdoj.gov",
+            "agencyContactEmail": "OJP.ResponseCenter@usdoj.gov",
+            "agencyContactEmailDesc": "Email",
+            "synopsisDesc": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Strategies to Support Children Exposed to Violence. This opportunity will support the implementation of violent crime reduction strategies focused on violent juvenile offenders and improving communities' ability to help children exposed to violence in their homes, schools, and communities. Through this program the incidence and impact of violence will be reduced by strengthening local efforts to address victimization of children exposed to violence and mitigate the risk of adverse long-term effects and negative outcomes associated with children's exposure to violence.",
+            "responseDate": "Nov 16, 2026 12:00:00 AM EST",
+            "fundingDescLinkUrl": "https://www.ojp.gov/funding/docs/ojjdp-2026-172752.pdf",
+            "fundingDescLinkDesc": "Full Announcement",
+            "postingDate": "Oct 09, 2026 12:00:00 AM EDT",
+            "costSharing": false,
+            "numberOfAwards": "9",
+            "estimatedFunding": "7335000",
+            "estimatedFundingFormatted": "7,335,000",
+            "awardCeiling": "815000",
+            "awardCeilingFormatted": "815,000",
+            "awardFloor": "0",
+            "awardFloorFormatted": "0",
+            "applicantEligibilityDesc": "Units of local government",
+            "createTimeStamp": "Oct 09, 2026 02:29:42 PM EDT",
+            "actionType": "U",
+            "actionDate": "Dec 21, 2026 09:37:30 AM EST",
+            "createdDate": "Oct 09, 2026 02:29:42 PM EDT",
+            "lastUpdatedDate": "Oct 09, 2026 02:29:42 PM EDT",
+            "applicantTypes": [
+              {
+                "id": "05",
+                "description": "Independent school districts"
+              },
+              {
+                "id": "02",
+                "description": "City or township governments"
+              },
+              {
+                "id": "13",
+                "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "07",
+                "description": "Native American tribal governments (Federally recognized)"
+              },
+              {
+                "id": "20",
+                "description": "Private institutions of higher education"
+              },
+              {
+                "id": "00",
+                "description": "State governments"
+              },
+              {
+                "id": "04",
+                "description": "Special district governments"
+              },
+              {
+                "id": "01",
+                "description": "County governments"
+              },
+              {
+                "id": "12",
+                "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+              },
+              {
+                "id": "11",
+                "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+              },
+              {
+                "id": "06",
+                "description": "Public and State controlled institutions of higher education"
+              },
+              {
+                "id": "25",
+                "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+              }
+            ],
+            "fundingInstruments": [
+              {
+                "id": "G",
+                "description": "Grant"
+              }
+            ],
+            "fundingActivityCategories": [
+              {
+                "id": "LJL",
+                "description": "Law, Justice and Legal Services"
+              }
+            ],
+            "responseDateStr": "2026-11-16-00-00-00",
+            "postingDateStr": "2026-10-09-00-00-00",
+            "createTimeStampStr": "2026-10-09-14-29-42"
+          },
+          "cfdas": [
+            {
+              "id": 435738,
+              "opportunityId": 364056,
+              "revision": 0,
+              "cfdaNumber": "16.818",
+              "programTitle": "Children Exposed to Violence"
+            }
+          ],
+          "synopsisModifiedFields": [],
+          "forecastModifiedFields": []
+        }
+      ],
       "opportunityPkgs": [
         {
           "id": 294352,
@@ -113181,7 +113319,7 @@
           "opportunityTitle": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
           "cfdaNumber": "16.818",
           "openingDate": "2026-10-09",
-          "closingDate": "2026-11-16",
+          "closingDate": "2026-12-22",
           "owningAgencyCode": "USDOJ-OJP-OJJDP",
           "agencyDetails": {
             "code": "OJJDP",
@@ -113206,16 +113344,21 @@
           "isMultiProject": "N",
           "extension": "pdf",
           "mimetype": "application/pdf",
-          "lastUpdate": "Oct 09, 2026 02:29:55 PM EDT",
+          "lastUpdate": "Dec 21, 2026 09:37:32 AM EST",
           "workspaceCompatibleFlag": "Y",
           "packageId": "PKG00294352",
           "openingDateStr": "2026-10-09-00-00-00",
-          "closingDateStr": "2026-11-16-00-00-00"
+          "closingDateStr": "2026-12-22-00-00-00"
         }
       ],
       "closedOpportunityPkgs": [],
       "originalDueDate": "Nov 16, 2026 12:00:00 AM EST",
-      "synopsisModifiedFields": [],
+      "synopsisModifiedFields": [
+        "revision",
+        "version",
+        "responseDate",
+        "createTimeStamp"
+      ],
       "forecastModifiedFields": [],
       "errorMessages": [],
       "synPostDateInPast": true,
