@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:22:00+00:00",
+  "checked_at": "2026-12-21T18:28:42+00:00",
   "complete": true,
   "records": [
     {
@@ -10923,20 +10923,6 @@
       ]
     },
     {
-      "id": "352741",
-      "number": "N00173-24-S-BA01",
-      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
-      "agencyCode": "DOD-ONR-NRL",
-      "agency": "Naval Research Laboratory",
-      "openDate": "03/01/2024",
-      "closeDate": "12/30/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "12.300"
-      ]
-    },
-    {
       "id": "360606",
       "number": "RFA-CA-27-005",
       "title": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
@@ -14619,20 +14605,6 @@
       ]
     },
     {
-      "id": "364459",
-      "number": "F27AS00034",
-      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
-      "agencyCode": "DOI-FWS",
-      "agency": "Fish and Wildlife Service",
-      "openDate": "12/18/2026",
-      "closeDate": "02/16/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "15.671"
-      ]
-    },
-    {
       "id": "364458",
       "number": "O-BJA-2026-172844",
       "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
@@ -14689,20 +14661,6 @@
       ]
     },
     {
-      "id": "363912",
-      "number": "DFOP0017890",
-      "title": "Advancing Global Health",
-      "agencyCode": "DOS-GHSD",
-      "agency": "Bureau of Global Health Security and Diplomacy",
-      "openDate": "09/21/2026",
-      "closeDate": "02/14/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "19.029"
-      ]
-    },
-    {
       "id": "364455",
       "number": "NNH26ZTR001N-26ESI-B8",
       "title": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)",
@@ -14717,6 +14675,20 @@
       ]
     },
     {
+      "id": "364459",
+      "number": "F27AS00034",
+      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
+      "agencyCode": "DOI-FWS",
+      "agency": "Fish and Wildlife Service",
+      "openDate": "12/18/2026",
+      "closeDate": "03/18/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "15.671"
+      ]
+    },
+    {
       "id": "364056",
       "number": "O-OJJDP-2026-172752",
       "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
@@ -14728,6 +14700,34 @@
       "docType": "synopsis",
       "cfdaList": [
         "16.818"
+      ]
+    },
+    {
+      "id": "363912",
+      "number": "DFOP0017890",
+      "title": "Advancing Global Health",
+      "agencyCode": "DOS-GHSD",
+      "agency": "Bureau of Global Health Security and Diplomacy",
+      "openDate": "09/21/2026",
+      "closeDate": "02/14/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "19.029"
+      ]
+    },
+    {
+      "id": "352741",
+      "number": "N00173-24-S-BA01",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+      "agencyCode": "DOD-ONR-NRL",
+      "agency": "Naval Research Laboratory",
+      "openDate": "03/01/2024",
+      "closeDate": "09/30/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.300"
       ]
     }
   ]
