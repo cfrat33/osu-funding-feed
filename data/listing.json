@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T09:25:42+00:00",
+  "checked_at": "2026-12-22T12:27:53+00:00",
   "complete": true,
   "records": [
     {
@@ -690,34 +690,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.350"
-      ]
-    },
-    {
-      "id": "359868",
-      "number": "FOR-TEMP-28924",
-      "title": "Dementia Care and Caregiver Support Intervention Research - Stages II - V",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.866"
-      ]
-    },
-    {
-      "id": "359867",
-      "number": "FOR-TEMP-28923",
-      "title": "Dementia Care and Caregiver Support Intervention Research - Stage I Only",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.866"
       ]
     },
     {
@@ -14550,6 +14522,20 @@
       ]
     },
     {
+      "id": "352741",
+      "number": "N00173-24-S-BA01",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+      "agencyCode": "DOD-ONR-NRL",
+      "agency": "Naval Research Laboratory",
+      "openDate": "03/01/2024",
+      "closeDate": "09/30/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "12.300"
+      ]
+    },
+    {
       "id": "364449",
       "number": "TI-27-008",
       "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
@@ -14617,6 +14603,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.532"
+      ]
+    },
+    {
+      "id": "359868",
+      "number": "TEMP-28924",
+      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "06/27/2025",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.866"
       ]
     },
     {
@@ -14732,17 +14732,37 @@
       ]
     },
     {
-      "id": "352741",
-      "number": "N00173-24-S-BA01",
-      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
-      "agencyCode": "DOD-ONR-NRL",
-      "agency": "Naval Research Laboratory",
-      "openDate": "03/01/2024",
-      "closeDate": "09/30/2027",
+      "id": "364471",
+      "number": "DE-FOA-0003666",
+      "title": "Early Career Research Program (ECRP)",
+      "agencyCode": "PAMS-SC",
+      "agency": "Office of Science",
+      "openDate": "12/22/2026",
+      "closeDate": "04/01/2027",
       "oppStatus": "posted",
       "docType": "synopsis",
       "cfdaList": [
-        "12.300"
+        "81.100",
+        "81.031",
+        "81.027",
+        "81.034",
+        "81.147",
+        "81.101",
+        "81.143"
+      ]
+    },
+    {
+      "id": "359867",
+      "number": "TEMP-28923",
+      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "06/27/2025",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.866"
       ]
     }
   ]
