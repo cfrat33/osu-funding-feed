@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T12:27:53+00:00",
+  "checked_at": "2026-12-22T15:24:11+00:00",
   "complete": true,
   "records": [
     {
@@ -14493,21 +14493,6 @@
       ]
     },
     {
-      "id": "363753",
-      "number": "USDA-FS-2026-GLRI-CWMA",
-      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
-      "agencyCode": "USDA-FS",
-      "agency": "Forest Service",
-      "openDate": "12/22/2026",
-      "closeDate": "04/05/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "10.693",
-        "10.664"
-      ]
-    },
-    {
       "id": "364433",
       "number": "RFA-FD-27-005",
       "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
@@ -14763,6 +14748,34 @@
       "docType": "forecast",
       "cfdaList": [
         "93.866"
+      ]
+    },
+    {
+      "id": "363753",
+      "number": "USDA-FS-2026-GLRI-CWMA",
+      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
+      "agencyCode": "USDA-FS",
+      "agency": "Forest Service",
+      "openDate": "12/22/2026",
+      "closeDate": "04/05/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "10.664"
+      ]
+    },
+    {
+      "id": "364472",
+      "number": "HHS-2027-ACL-AOA-CGPS-0024",
+      "title": "Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers",
+      "agencyCode": "HHS-ACL",
+      "agency": "Administration for Community Living",
+      "openDate": "12/22/2026",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
+      "cfdaList": [
+        "93.052"
       ]
     }
   ]
