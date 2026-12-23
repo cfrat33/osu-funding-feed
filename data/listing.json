@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T03:25:07+00:00",
+  "checked_at": "2026-12-23T06:31:33+00:00",
   "complete": true,
   "records": [
     {
@@ -14629,20 +14629,6 @@
       "docType": "synopsis",
       "cfdaList": [
         "15.671"
-      ]
-    },
-    {
-      "id": "364056",
-      "number": "O-OJJDP-2026-172752",
-      "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
-      "agencyCode": "USDOJ-OJP-OJJDP",
-      "agency": "Office of Juvenile Justice Delinquency Prevention ",
-      "openDate": "10/09/2026",
-      "closeDate": "12/22/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "16.818"
       ]
     },
     {
