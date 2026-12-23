@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T12:30:01+00:00",
+  "checked_at": "2026-12-23T15:23:29+00:00",
   "complete": true,
   "records": [
     {
@@ -14680,17 +14680,31 @@
       ]
     },
     {
-      "id": "359867",
-      "number": "TEMP-28923",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
+      "id": "364340",
+      "number": "NHTSA-693JJ927R000014-FY27",
+      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
+      "agencyCode": "DOT-NHTSA",
+      "agency": "National Highway Traffic Safety Administration",
+      "openDate": "12/03/2026",
+      "closeDate": "02/05/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
       "cfdaList": [
-        "93.866"
+        "20.614"
+      ]
+    },
+    {
+      "id": "363753",
+      "number": "USDA-FS-2026-GLRI-CWMA",
+      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
+      "agencyCode": "USDA-FS",
+      "agency": "Forest Service",
+      "openDate": "12/22/2026",
+      "closeDate": "04/05/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "10.664"
       ]
     },
     {
@@ -14723,31 +14737,17 @@
       ]
     },
     {
-      "id": "363753",
-      "number": "USDA-FS-2026-GLRI-CWMA",
-      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
-      "agencyCode": "USDA-FS",
-      "agency": "Forest Service",
-      "openDate": "12/22/2026",
-      "closeDate": "04/05/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
+      "id": "359867",
+      "number": "TEMP-28923",
+      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
+      "agencyCode": "HHS-NIH11",
+      "agency": "National Institutes of Health",
+      "openDate": "06/27/2025",
+      "closeDate": "",
+      "oppStatus": "forecasted",
+      "docType": "forecast",
       "cfdaList": [
-        "10.664"
-      ]
-    },
-    {
-      "id": "364340",
-      "number": "NHTSA-693JJ927R000014-FY27",
-      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
-      "agencyCode": "DOT-NHTSA",
-      "agency": "National Highway Traffic Safety Administration",
-      "openDate": "12/03/2026",
-      "closeDate": "02/05/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "20.614"
+        "93.866"
       ]
     }
   ]
