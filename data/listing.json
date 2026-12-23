@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T21:25:51+00:00",
+  "checked_at": "2026-12-23T00:40:55+00:00",
   "complete": true,
   "records": [
     {
@@ -13697,20 +13697,6 @@
       ]
     },
     {
-      "id": "364340",
-      "number": "NHTSA-693JJ927R000014-FY27",
-      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
-      "agencyCode": "DOT-NHTSA",
-      "agency": "National Highway Traffic Safety Administration",
-      "openDate": "12/03/2026",
-      "closeDate": "01/07/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "20.614"
-      ]
-    },
-    {
       "id": "363687",
       "number": "HRSA-27-043",
       "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
@@ -14762,6 +14748,20 @@
       "docType": "synopsis",
       "cfdaList": [
         "10.664"
+      ]
+    },
+    {
+      "id": "364340",
+      "number": "NHTSA-693JJ927R000014-FY27",
+      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
+      "agencyCode": "DOT-NHTSA",
+      "agency": "National Highway Traffic Safety Administration",
+      "openDate": "12/03/2026",
+      "closeDate": "02/05/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "20.614"
       ]
     }
   ]
