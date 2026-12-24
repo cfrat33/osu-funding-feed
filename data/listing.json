@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T03:26:46+00:00",
+  "checked_at": "2026-12-24T06:31:30+00:00",
   "complete": true,
   "records": [
     {
@@ -14534,20 +14534,6 @@
       ]
     },
     {
-      "id": "359868",
-      "number": "TEMP-28924",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.866"
-      ]
-    },
-    {
       "id": "364458",
       "number": "O-BJA-2026-172844",
       "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
@@ -14734,20 +14720,6 @@
       "cfdaList": [
         "93.24R",
         "93.853"
-      ]
-    },
-    {
-      "id": "359867",
-      "number": "TEMP-28923",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
-      "agencyCode": "HHS-NIH11",
-      "agency": "National Institutes of Health",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "oppStatus": "forecasted",
-      "docType": "forecast",
-      "cfdaList": [
-        "93.866"
       ]
     }
   ]
