@@ -1,23 +1,23 @@
 {
-  "started_at": "2026-12-26T00:37:57+00:00",
+  "started_at": "2026-12-26T03:22:45+00:00",
   "schedule": "Every 3 hours, best effort",
   "scope": "Grants.gov posted and forecast opportunities listing higher-education or unrestricted eligibility. Other sources are not independently collected.",
   "status": "success",
   "errors": [],
   "source_listing_count": 911,
-  "details_due": 27,
-  "finished_at": "2026-12-26T00:38:28+00:00",
-  "request_count": 32,
-  "elapsed_seconds": 31.5,
-  "details_checked": 27,
+  "details_due": 62,
+  "finished_at": "2026-12-26T03:23:51+00:00",
+  "request_count": 67,
+  "elapsed_seconds": 66.6,
+  "details_checked": 62,
   "excluded_test_records": 0,
   "coverage": {
     "listing_complete": true,
     "listed_records": 911,
     "detailed_active_records": 911,
     "pending_detail_records": 0,
-    "details_checked_this_run": 27,
-    "details_due_this_run": 27,
+    "details_checked_this_run": 62,
+    "details_due_this_run": 62,
     "detail_refresh_ttl_hours": 24
   }
 }
