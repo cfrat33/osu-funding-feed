@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T12:26:52+00:00",
+  "checked_at": "2026-12-31T15:22:35+00:00",
   "complete": true,
   "records": [
     {
@@ -9240,20 +9240,6 @@
       ]
     },
     {
-      "id": "361754",
-      "number": "PA-FPH-27-001",
-      "title": "Title X Family Planning Services Grants",
-      "agencyCode": "HHS-OPHS",
-      "agency": "Office of the Assistant Secretary for Health",
-      "openDate": "04/03/2026",
-      "closeDate": "01/11/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "93.217"
-      ]
-    },
-    {
       "id": "359152",
       "number": "RFA-AR-28-001",
       "title": "NIAMS P30 Centers Program (P30 - Clinical Trial Not Allowed)",
@@ -14762,6 +14748,20 @@
       "docType": "forecast",
       "cfdaList": [
         "93.048"
+      ]
+    },
+    {
+      "id": "361754",
+      "number": "PA-FPH-27-001",
+      "title": "Title X Family Planning Services Grants",
+      "agencyCode": "HHS-OPHS",
+      "agency": "Office of the Assistant Secretary for Health",
+      "openDate": "04/03/2026",
+      "closeDate": "01/11/2027",
+      "oppStatus": "posted",
+      "docType": "synopsis",
+      "cfdaList": [
+        "93.217"
       ]
     }
   ]
