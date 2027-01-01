@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T03:27:14+00:00",
+  "checked_at": "2027-01-01T06:32:27+00:00",
   "complete": true,
   "records": [
     {
@@ -5975,20 +5975,6 @@
       ]
     },
     {
-      "id": "362303",
-      "number": "F26AS00084",
-      "title": "F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "agencyCode": "DOI-FWS",
-      "agency": "Fish and Wildlife Service",
-      "openDate": "05/07/2026",
-      "closeDate": "12/31/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "15.662"
-      ]
-    },
-    {
       "id": "362352",
       "number": "RFA-DC-28-007",
       "title": "Advancing Screening, Diagnosis, and Referral for Late Talking Children",
@@ -6916,20 +6902,6 @@
       ]
     },
     {
-      "id": "362749",
-      "number": "F26AS00083",
-      "title": "F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "agencyCode": "DOI-FWS",
-      "agency": "Fish and Wildlife Service",
-      "openDate": "06/10/2026",
-      "closeDate": "12/31/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "15.662"
-      ]
-    },
-    {
       "id": "362752",
       "number": "PAR-27-109",
       "title": "Exploratory Clinical Trial Grants in Arthritis and Musculoskeletal and Skin Diseases",
@@ -7097,20 +7069,6 @@
       "cfdaList": [
         "93.173",
         "93.286"
-      ]
-    },
-    {
-      "id": "362498",
-      "number": "F26AS00085",
-      "title": "F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "agencyCode": "DOI-FWS",
-      "agency": "Fish and Wildlife Service",
-      "openDate": "05/20/2026",
-      "closeDate": "12/31/2026",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "15.662"
       ]
     },
     {
