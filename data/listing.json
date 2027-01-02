@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T03:24:50+00:00",
+  "checked_at": "2027-01-02T06:29:10+00:00",
   "complete": true,
   "records": [
     {
@@ -5664,20 +5664,6 @@
       "docType": "forecast",
       "cfdaList": [
         "93.866"
-      ]
-    },
-    {
-      "id": "361080",
-      "number": "W912HZ26S0001",
-      "title": "ERDC Broad Agency Announcement",
-      "agencyCode": "DOD-COE-ERDC",
-      "agency": "Engineer Research and Development Center",
-      "openDate": "01/02/2026",
-      "closeDate": "01/01/2027",
-      "oppStatus": "posted",
-      "docType": "synopsis",
-      "cfdaList": [
-        "12.630"
       ]
     },
     {
